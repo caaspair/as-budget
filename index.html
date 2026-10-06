@@ -2094,6 +2094,25 @@ function renderRecap(){
   const breakdown = categoryBreakdown(year, scope);
   const scopeLabel = {commun:'compte commun', moi:'comptes Scott', amelia:'comptes Amélia', tous:'tout le foyer'};
 
+  // --- Réel vs prévu par personne (perso + part du commun), selon le propriétaire de la catégorie ---
+  const splitScott = (STATE.config.splitScott!=null ? Number(STATE.config.splitScott) : 60);
+  const splitShare = {moi: splitScott/100, amelia: 1 - splitScott/100};
+  const sumReal = (list, type)=> list.reduce((t,c)=>t+sommeCategorie(year,c.id,type,todayISO()),0);
+  const catsOf = (type,o)=> STATE.config.categories.filter(c=>c.type===type && ownerOf(c)===o);
+  const comDepList = catsOf('depense','commun'), comRevList = catsOf('revenu','commun');
+  const comDepPrev = groupPlannedTotal(comDepList, year), comDepReal = sumReal(comDepList,'depense');
+  const comRevPrev = groupPlannedTotal(comRevList, year), comRevReal = sumReal(comRevList,'revenu');
+  const personRecap = ['moi','amelia'].map(o=>{
+    const dl = catsOf('depense',o), rl = catsOf('revenu',o), sh = splitShare[o];
+    const persoPrev = groupPlannedTotal(dl, year), persoReal = sumReal(dl,'depense');
+    const revPrev = groupPlannedTotal(rl, year) + comRevPrev*sh, revReal = sumReal(rl,'revenu') + comRevReal*sh;
+    const comPrev = comDepPrev*sh, comReal = comDepReal*sh;
+    return {o, pct: Math.round(sh*100), revPrev, revReal, comPrev, comReal, persoPrev, persoReal,
+            depPrev: comPrev+persoPrev, depReal: comReal+persoReal,
+            ecoPrev: revPrev-comPrev-persoPrev, ecoReal: revReal-comReal-persoReal};
+  });
+  const pairRow = (label, real, prev, cls)=>`<div class="tx-row"><div class="tx-mid"><div class="tx-cat">${label}</div><div class="tx-meta">prévu ${fmt(prev)}</div></div><div class="tx-amt ${cls||''}">${fmt(real)}</div></div>`;
+
   el.innerHTML = `
     <div class="topbar">
       <div class="eyebrow">Historique</div>
@@ -2115,6 +2134,23 @@ function renderRecap(){
           </div>
         `).join('')}
       </div>
+
+      <div class="owner-section-title" style="margin-top:6px;padding-bottom:4px;border-bottom:2px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;">
+        <span style="font-size:16px;font-weight:700;">Réel ${year} par personne</span>
+        <span style="font-size:13px;font-weight:600;color:var(--ink-faint);">Commun : ${fmt(comDepReal)} / ${fmt(comDepPrev)} prévu</span>
+      </div>
+      ${personRecap.map(p=>`
+        <div class="group-header" style="display:flex;justify-content:space-between;align-items:baseline;">
+          <span>${p.o==='moi'?'Scott':'Amélia'} · ${p.pct}% du commun</span>
+          <span style="font-size:12.5px;font-weight:600;color:var(--ink-faint);">Dépenses : ${fmt(p.depReal)} / ${fmt(p.depPrev)}</span>
+        </div>
+        <div class="card">
+          ${pairRow('Revenus reçus', p.revReal, p.revPrev, 'good')}
+          ${pairRow('Dépenses communes ('+p.pct+'%)', p.comReal, p.comPrev)}
+          ${pairRow('Dépenses perso', p.persoReal, p.persoPrev)}
+          <div class="tx-row"><div class="tx-mid"><div class="tx-cat"><b>Économies réalisées</b></div><div class="tx-meta">visées ${fmt(p.ecoPrev)}</div></div><div class="tx-amt ${p.ecoReal>=0?'good':'bad'}">${fmtSigned(p.ecoReal)}</div></div>
+        </div>
+      `).join('')}
 
       <div class="seg" style="margin-bottom:14px;">
         <button type="button" data-scope="commun" class="${scope==='commun'?'active':''}" style="padding:8px 4px;">Commun</button>
@@ -2188,8 +2224,8 @@ function renderBudget(){
   const el = document.getElementById('screen-budget');
   const dep = STATE.config.categories.filter(c=>c.type==='depense');
   const rev = STATE.config.categories.filter(c=>c.type==='revenu');
-  const totalDep = dep.reduce((s,c)=>s+effectiveAnnual(c,new Date().getFullYear()),0);
-  const totalRev = rev.reduce((s,c)=>s+effectiveAnnual(c,new Date().getFullYear()),0);
+  const totalDep = groupPlannedTotal(dep);
+  const totalRev = groupPlannedTotal(rev);
 
   const depByOwner = {commun:[], moi:[], amelia:[]};
   dep.forEach(c=> (depByOwner[ownerOf(c)] = depByOwner[ownerOf(c)]||[]).push(c));
@@ -2197,6 +2233,21 @@ function renderBudget(){
   const revGroups = {moi:[], amelia:[], commun:[]};
   rev.forEach(c=> (revGroups[ownerOf(c)] = revGroups[ownerOf(c)]||[]).push(c));
   const revGroupLabel = {moi:'Revenus Scott', amelia:'Revenus d’Amélia', commun:'Revenus communs'};
+
+  // --- Récap par personne : perso + part des dépenses communes ---
+  const splitScott = (STATE.config.splitScott!=null ? Number(STATE.config.splitScott) : 60);
+  const splitShare = {moi: splitScott/100, amelia: 1 - splitScott/100};
+  const depCommun = groupPlannedTotal(depByOwner.commun||[]);
+  const revCommun = groupPlannedTotal(revGroups.commun||[]);
+  const personSummary = ['moi','amelia'].map(o=>{
+    const perso = groupPlannedTotal(depByOwner[o]||[]);
+    const partCommun = depCommun*splitShare[o];
+    const revPerso = groupPlannedTotal(revGroups[o]||[]);
+    const revPart = revCommun*splitShare[o];
+    const revenus = revPerso + revPart;
+    const depTotal = perso + partCommun;
+    return {o, perso, partCommun, revenus, depTotal, eco: revenus-depTotal, pct: Math.round(splitShare[o]*100)};
+  });
 
   el.innerHTML = `
     <div class="topbar">
@@ -2210,6 +2261,28 @@ function renderBudget(){
       </div>
       <div class="stat-row">
         <div class="stat-box"><div class="lbl">Épargne prévue / an</div><div class="val ${totalRev-totalDep>=0?'good':'bad'}">${fmtSigned(totalRev-totalDep)}</div></div>
+      </div>
+
+      <div class="owner-section-title" style="margin-top:6px;padding-bottom:4px;border-bottom:2px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;">
+        <span style="font-size:16px;font-weight:700;">Dépenses prévues par an</span>
+        <span style="font-size:13px;font-weight:600;color:var(--ink-faint);">Commun : ${fmt(depCommun)}</span>
+      </div>
+      ${personSummary.map(p=>`
+        <div class="group-header" style="display:flex;justify-content:space-between;align-items:baseline;">
+          <span>${p.o==='moi'?'Scott':'Amélia'} · ${p.pct}% du commun</span>
+          <span style="font-size:12.5px;font-weight:600;color:var(--ink-faint);">Dépenses : ${fmt(p.depTotal)}</span>
+        </div>
+        <div class="card">
+          <div class="tx-row"><div class="tx-mid"><div class="tx-cat">Revenus prévus</div></div><div class="tx-amt good">${fmt(p.revenus)}</div></div>
+          <div class="tx-row"><div class="tx-mid"><div class="tx-cat">Dépenses communes (${p.pct}%)</div></div><div class="tx-amt">${fmt(p.partCommun)}</div></div>
+          <div class="tx-row"><div class="tx-mid"><div class="tx-cat">Dépenses perso</div></div><div class="tx-amt">${fmt(p.perso)}</div></div>
+          <div class="tx-row"><div class="tx-mid"><div class="tx-cat"><b>Économies visées</b></div></div><div class="tx-amt ${p.eco>=0?'good':'bad'}">${fmtSigned(p.eco)}</div></div>
+        </div>
+      `).join('')}
+      <div class="card" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12.5px;">
+        <span>Répartition du commun : Scott</span>
+        <input type="number" id="splitScott" min="0" max="100" step="1" value="${splitScott}" style="width:70px;">
+        <span>% · Amélia ${100-splitScott}%</span>
       </div>
 
       <button class="btn btn-primary btn-block" id="addCatBtn" style="margin-bottom:16px;">+ Ajouter une catégorie</button>
@@ -2241,6 +2314,12 @@ function renderBudget(){
       }).join('') || `<div class="group-header">Dépenses</div>${emptyRow()}`}
     </main>
   `;
+  document.getElementById('splitScott').onchange = async (e)=>{
+    const v = Math.max(0, Math.min(100, parseFloat(e.target.value)||0));
+    STATE.config.splitScott = v;
+    await saveConfig();
+    renderBudget();
+  };
   document.getElementById('addCatBtn').onclick = ()=> openCategoryModal();
   el.querySelectorAll('.cat-row').forEach(row=>{
     row.onclick = ()=>{
@@ -2250,13 +2329,18 @@ function renderBudget(){
   });
 }
 function emptyRow(){ return `<div class="empty-state" style="padding:20px;"><p>Aucune catégorie.</p></div>`; }
-function catPlannedAmount(c){
-  const y = new Date().getFullYear();
-  const isPonctuel = c.mode==='mensuel' && Number(c.annual||0)===0 && c.scheduledChange && c.scheduledChange.toKey;
-  if(isPonctuel) return c.scheduledChange.amount*monthsBetweenInclusive(c.scheduledChange.fromKey,c.scheduledChange.toKey);
+function catPlannedAmount(c, year){
+  const y = year || new Date().getFullYear();
+  if(c.mode==='mensuel'){
+    // somme réelle des 12 mois : tient compte du mois de début, des changements programmés,
+    // des dépenses ponctuelles et des ajustements manuels
+    let t = 0;
+    for(let m=1; m<=12; m++) t += baseMonthlyAmount(c, y, m);
+    return t;
+  }
   return effectiveAnnual(c, y);
 }
-function groupPlannedTotal(list){ return list.reduce((s,c)=>s+catPlannedAmount(c),0); }
+function groupPlannedTotal(list, year){ return list.reduce((s,c)=>s+catPlannedAmount(c, year),0); }
 function budgetRow(c){
   const owner = ownerOf(c);
   const y = new Date().getFullYear();
