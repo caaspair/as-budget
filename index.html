@@ -66,7 +66,7 @@
   }
   ::selection{background:var(--accent-soft);}
   a{color:inherit;}
-
+ 
   /* Header */
   .topbar{
     position:sticky; top:0; z-index:20;
@@ -92,12 +92,12 @@
     font-weight:600; font-size:14.5px; flex:1; text-align:center;
     text-transform:capitalize;
   }
-
+ 
   main{padding:16px 16px 8px;}
   .screen{display:none;}
   .screen.active{display:block; animation:fadein .18s ease;}
   @keyframes fadein{from{opacity:0; transform:translateY(4px)} to{opacity:1; transform:none}}
-
+ 
   /* Cards */
   .card{
     background:var(--surface);
@@ -125,7 +125,7 @@
   .hero-split div{flex:1; background:rgba(255,255,255,.08); border-radius:var(--radius-sm); padding:10px 12px;}
   .hero-split .lbl{font-size:10.5px; color:#9FC1B4; text-transform:uppercase; letter-spacing:.06em;}
   .hero-split .val{font-size:16px; font-weight:600; margin-top:3px; font-family:'IBM Plex Mono',monospace;}
-
+ 
   .stat-row{display:flex; gap:10px; margin-bottom:14px;}
   .stat-box{
     flex:1; background:var(--surface); border-radius:var(--radius); padding:14px;
@@ -135,7 +135,7 @@
   .stat-box .val{font-size:18px; font-weight:600; margin-top:5px;}
   .stat-box .val.good{color:var(--good);}
   .stat-box .val.bad{color:var(--bad);}
-
+ 
   /* Gauge (signature element) */
   .gauge-item{padding:12px 0; border-bottom:1px solid var(--line);}
   .gauge-item:last-child{border-bottom:none;}
@@ -165,13 +165,13 @@
   .gauge-delta{font-size:12px; margin-top:6px; font-weight:600;}
   .gauge-delta.good{color:var(--good);}
   .gauge-delta.bad{color:var(--bad);}
-
+ 
   .group-header{
     font-size:12px; font-weight:700; color:var(--ink-soft); text-transform:uppercase;
     letter-spacing:.06em; margin:22px 0 8px 4px;
   }
   .group-header:first-child{margin-top:0;}
-
+ 
   /* Grille de cartes pour le suivi par catégorie */
   .gauges-grid{
     display:grid; grid-template-columns:repeat(auto-fill, minmax(210px,1fr)); gap:10px;
@@ -180,7 +180,7 @@
     background:var(--surface-soft); border:1px solid var(--line); border-radius:12px;
     padding:12px 14px; margin:0;
   }
-
+ 
   /* Bilan du mois : colonnes Revenus / Dépenses */
   .bilan-grid{display:flex; gap:22px; flex-wrap:wrap;}
   .bilan-col{flex:1; min-width:230px;}
@@ -196,10 +196,10 @@
   }
   .mini-group-label:first-child{margin-top:0;}
   @media (max-width:600px){ .bilan-grid{flex-direction:column; gap:6px;} }
-
+ 
   details > summary{ list-style:none; }
   details > summary::-webkit-details-marker{ display:none; }
-
+ 
   /* Buttons */
   .btn{
     border:none; border-radius:12px; padding:12px 16px; font-family:'Inter'; font-weight:600;
@@ -216,7 +216,7 @@
     border:none; box-shadow:0 8px 20px rgba(47,111,94,.4); font-size:26px; cursor:pointer;
   }
   @media (max-width:520px){ .fab{right:18px;} }
-
+ 
   /* Bottom nav */
   nav.tabbar{
     position:fixed; bottom:0; left:0; right:0; z-index:20;
@@ -231,7 +231,7 @@
   }
   nav.tabbar button.active{color:var(--accent);}
   nav.tabbar svg{width:21px; height:21px;}
-
+ 
   /* Lists */
   .tx-row{display:flex; align-items:center; gap:12px; padding:11px 0; border-bottom:1px solid var(--line);}
   .tx-row:last-child{border-bottom:none;}
@@ -245,11 +245,11 @@
   .tx-row{position:relative;}
   .tx-actions{display:flex; gap:6px; margin-left:6px;}
   .icon-btn{background:none;border:none;cursor:pointer;color:var(--ink-faint); padding:4px; font-size:15px;}
-
+ 
   .empty-state{text-align:center; padding:40px 20px; color:var(--ink-faint);}
   .empty-state .em-icon{font-size:34px; margin-bottom:8px;}
   .empty-state p{font-size:13.5px; line-height:1.5; margin:4px 0 0;}
-
+ 
   input, select, textarea{
     width:100%; padding:11px 12px; border-radius:10px; border:1px solid var(--line);
     background:var(--surface-soft); font-family:'Inter'; font-size:14.5px; color:var(--ink);
@@ -262,7 +262,7 @@
   .seg{display:flex; background:var(--surface-soft); border:1px solid var(--line); border-radius:10px; padding:3px;}
   .seg button{flex:1; border:none; background:none; padding:8px; border-radius:8px; font-weight:600; font-size:13.5px; cursor:pointer; color:var(--ink-soft);}
   .seg button.active{background:var(--accent); color:#fff;}
-
+ 
   /* Modal */
   .modal-backdrop{
     position:fixed; inset:0; background:rgba(20,26,32,.5); z-index:50;
@@ -282,7 +282,7 @@
   .modal-close{background:none;border:none;font-size:20px;color:var(--ink-faint); cursor:pointer; padding:4px;}
   .modal-foot{display:flex; gap:10px; margin-top:18px;}
   .modal-foot .btn{flex:1;}
-
+ 
   .toast{
     position:fixed; bottom:100px; left:50%; transform:translateX(-50%) translateY(20px);
     background:var(--ink); color:#fff; padding:10px 18px; border-radius:30px; font-size:13.5px;
@@ -290,7 +290,7 @@
     white-space:nowrap;
   }
   .toast.show{opacity:1; transform:translateX(-50%) translateY(0);}
-
+ 
   .helper-note{
     font-size:12px; color:var(--ink-faint); line-height:1.5; margin-top:8px;
   }
@@ -313,7 +313,62 @@
   .login-card p{color:var(--ink-faint); font-size:13.5px; margin:0 0 20px;}
   .login-error{color:var(--bad); font-size:13px; margin-top:8px; min-height:16px;}
   .logout-link{font-size:12.5px; color:var(--ink-faint); text-decoration:underline; cursor:pointer;}
-
+ 
+  /* ===== Lisibilité : barres, blocs repliables ===== */
+  .gauge-track.slim{height:8px;}
+  .stackbar{display:flex; height:12px; background:#EDEAE0; border-radius:20px; overflow:hidden;}
+  .stackbar span{display:block; height:100%;}
+  .stackbar span + span{margin-left:2px;}
+  details.fold > summary{cursor:pointer; position:relative; padding-right:22px; outline:none;}
+  details.fold > summary::after{
+    content:'›'; position:absolute; right:4px; top:50%; transform:translateY(-50%);
+    font-size:20px; line-height:1; color:var(--ink-faint); transition:transform .2s ease;
+  }
+  details.fold[open] > summary::after{transform:translateY(-50%) rotate(90deg);}
+  details.fold.plain > summary{font-size:13px; font-weight:600; color:var(--accent); padding:6px 22px 6px 0;}
+  .grp{border-bottom:1px solid var(--line);}
+  .grp:last-child{border-bottom:none;}
+  .grp > summary{padding:13px 22px 13px 0;}
+  .grp-top{display:flex; justify-content:space-between; align-items:baseline; gap:10px; margin-bottom:7px;}
+  .grp-name{font-weight:600; font-size:15px; display:flex; align-items:center; gap:8px; min-width:0;}
+  .grp-fig{font-family:'IBM Plex Mono',monospace; font-weight:600; font-size:13.5px; white-space:nowrap;}
+  .grp-fig small{font-weight:500; color:var(--ink-faint); font-size:11.5px;}
+  .grp-body{padding:2px 0 12px 14px; display:grid; gap:12px;}
+  .cat-mini{cursor:pointer;}
+  .cat-mini .grp-top{margin-bottom:5px;}
+  .cat-mini .grp-name{font-weight:500; font-size:13.5px;}
+  .dot{display:inline-block; width:10px; height:10px; border-radius:50%; flex-shrink:0;}
+  .big-num{font-family:'Fraunces',serif; font-size:30px; font-weight:600; line-height:1.1;}
+  .big-num.good{color:var(--good);} .big-num.bad{color:var(--bad);}
+  .sub-note{font-size:12.5px; color:var(--ink-faint); margin-top:3px;}
+  .fc-row{display:flex; justify-content:space-between; align-items:baseline; margin:14px 0 6px; font-size:13.5px; font-weight:600;}
+  .fc-row b{font-family:'IBM Plex Mono',monospace; font-size:14px;}
+  .fc-row b.good{color:var(--good);} .fc-row b.bad{color:var(--bad);}
+  .legend{display:flex; gap:14px; flex-wrap:wrap; margin-top:10px; font-size:11.5px; color:var(--ink-soft);}
+  .legend i{display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:5px; vertical-align:-1px;}
+  .hero-bars{display:grid; gap:9px; margin-top:16px;}
+  .hb{display:grid; grid-template-columns:78px 1fr auto; gap:10px; align-items:center; font-size:12.5px; color:#B9D2C7;}
+  .hb b{font-family:'IBM Plex Mono',monospace; color:#F1EEE4; font-size:13.5px;}
+  .hb-track{height:9px; background:rgba(255,255,255,.12); border-radius:20px; overflow:hidden;}
+  .hb-track i{display:block; height:100%; border-radius:20px;}
+  .hero-foot{margin-top:14px; font-size:12.5px; color:#B9D2C7;}
+  .card-head{display:flex; justify-content:space-between; align-items:baseline; gap:10px; margin-bottom:12px;}
+  .card-head .card-title{margin-bottom:0;}
+  .card-hint{font-size:11.5px; color:var(--ink-faint);}
+  .two-up{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin-bottom:14px;}
+  .two-up .card{margin-bottom:0;}
+  .plan-section{margin-top:22px;}
+  .sec-title{display:flex; justify-content:space-between; align-items:baseline; padding-bottom:6px; border-bottom:2px solid var(--line); margin:22px 0 4px;}
+  .sec-title span:first-child{font-size:16px; font-weight:700;}
+  .sec-title span:last-child{font-size:13px; font-weight:600; color:var(--ink-faint);}
+  .month-cols{display:flex; gap:4px; align-items:flex-end;}
+  .month-col{flex:1; display:flex; flex-direction:column; align-items:center; gap:5px; min-width:0;}
+  .month-col .pair{display:flex; gap:2px; align-items:flex-end; height:96px;}
+  .month-col .pair span{display:block; width:7px; border-radius:3px 3px 0 0; min-height:0;}
+  .month-col .ml{font-size:10px; font-weight:600; color:var(--ink-soft); text-transform:capitalize;}
+  .month-col.now .ml{color:var(--accent);}
+  .month-col.now{background:var(--surface-soft); border-radius:8px; padding:4px 0;}
+ 
   /* ===== Version bureau (grand écran) : menu latéral + mise en page large ===== */
   @media (min-width:900px){
     body{ display:flex; justify-content:center; padding:28px 20px; }
@@ -350,6 +405,8 @@
     }
     #screen-dashboard main > .hero-card{ grid-column:1 / -1; }
     #screen-dashboard main > .accounts-card{ grid-column:1 / -1; }
+    #screen-dashboard main > .wide{ grid-column:1 / -1; }
+    .hb{grid-template-columns:100px 1fr auto;}
     #screen-tx main, #screen-budget main, #screen-accounts main, #screen-recap main{
       display:block;
     }
@@ -360,14 +417,14 @@
 </style>
 </head>
 <body>
-
+ 
 <div id="app">
   <div id="loading" class="loading-screen">Chargement du budget…</div>
 </div>
-
+ 
 <div class="toast" id="toast"></div>
 <div class="modal-backdrop" id="modalBackdrop"><div class="modal-sheet" id="modalSheet"></div></div>
-
+ 
 <script>
 /* ============================= FIREBASE ============================= */
 const firebaseConfig = {
@@ -383,7 +440,7 @@ firebase.initializeApp(firebaseConfig);
 const auth = firebase.auth();
 const db = firebase.firestore();
 let appStarted = false;
-
+ 
 function renderLogin(errorMsg){
   document.getElementById('app').innerHTML = `
     <div class="login-screen">
@@ -411,7 +468,7 @@ function renderLogin(errorMsg){
   document.getElementById('loginBtn').onclick = doLogin;
   document.getElementById('loginPass').addEventListener('keydown', e=>{ if(e.key==='Enter') doLogin(); });
 }
-
+ 
 auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL).finally(()=>{
   auth.onAuthStateChanged(user=>{
     if(user){
@@ -425,6 +482,8 @@ auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL).finally(()=>{
 const MONTHS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
 const fmt = n => new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR',maximumFractionDigits:2}).format(n||0);
 const fmtSigned = n => (n>=0?'+':'') + fmt(n);
+const fmt0 = n => new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(Math.round(n||0));
+const fmtSigned0 = n => (n>=0?'+':'') + fmt0(n);
 const uid = () => Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-3);
 const todayISO = () => new Date().toISOString().slice(0,10);
 const isLeap = y => (y%4===0 && y%100!==0) || y%400===0;
@@ -432,7 +491,7 @@ const dayOfYear = d => { const start = new Date(d.getFullYear(),0,1); return Mat
 const daysInYear = y => isLeap(y)?366:365;
 const lastDayOfMonth = (y,m) => new Date(y, m, 0).getDate(); // m is 1-indexed month
 const clamp = (v,a,b) => Math.max(a,Math.min(b,v));
-
+ 
 function toast(msg){
   const t = document.getElementById('toast');
   t.textContent = msg;
@@ -440,7 +499,7 @@ function toast(msg){
   clearTimeout(t._h);
   t._h = setTimeout(()=>t.classList.remove('show'), 2200);
 }
-
+ 
 /* ============================= ETAT ============================= */
 let STATE = {
   config: null,        // {accounts:[], categories:[]}
@@ -452,7 +511,7 @@ let STATE = {
   recapScope: 'commun', // 'commun' or 'tous', for the récap screen
   recapYear: new Date().getFullYear(),
 };
-
+ 
 function defaultConfig(){
   const today = todayISO();
   const acc = (name, owner='commun') => ({id:uid(), name, balance:0, balanceDate:today, owner});
@@ -477,24 +536,24 @@ function defaultConfig(){
       dep('Entretien / réparations','Logement',600,'mensuel'),
       dep('Femme de ménage','Logement',1920,'mensuel'),
       dep('Travaux / rénovation','Logement',0,'mensuel'),
-
+ 
       dep('Assurance auto','Transport',550,'echeance',1),
       dep('Carburant','Transport',1200,'mensuel'),
       dep('Entretien véhicule','Transport',300,'mensuel'),
-
+ 
       dep('Courses','Alimentation',4680,'mensuel'),
       dep('Autre alimentation','Alimentation',350,'mensuel'),
-
+ 
       dep('Frais médicaux','Animaux',240,'mensuel'),
       dep('Autres frais animaux','Animaux',60,'mensuel'),
-
+ 
       dep('Frais bancaires','Banque',163,'mensuel'),
-
+ 
       dep('Taxe foncière','Impôts',1400,'echeance',11),
-
+ 
       dep('Cadeaux','Autres',600,'mensuel'),
       dep('Médecin','Autres',100,'mensuel'),
-
+ 
       dep('Sorties','Loisirs',1200,'mensuel'),
       dep('Habillement','Loisirs',480,'mensuel'),
       dep('Football','Loisirs',240,'mensuel'),
@@ -506,23 +565,23 @@ function defaultConfig(){
       dep('Spotify','Loisirs',180,'mensuel'),
       dep('Amazon Prime','Loisirs',60,'echeance',3),
       dep('IPTV','Loisirs',90,'echeance',1),
-
+ 
       rev('Salaire Scott',27132,'moi'),
       rev('Salaire Amélia',5000,'amelia'),
       rev('Primes / autres revenus',0,'commun'),
     ]
   };
 }
-
+ 
 const UNCAT_DEP = {id:'_uncat_dep', type:'depense', name:'Non catégorisé', group:'Autres', annual:0, mode:'mensuel', dueMonth:null, owner:'commun'};
 const UNCAT_REV = {id:'_uncat_rev', type:'revenu', name:'Non catégorisé', group:'Revenus', annual:0, mode:'mensuel', dueMonth:null, owner:'commun'};
 const OWNER_LABEL = {commun:'Commun', moi:'Scott', amelia:'Amélia'};
 function ownerOf(o){ return (o && o.owner) || 'commun'; }
-
+ 
 /* ============================= STOCKAGE (Firestore, temps réel) ============================= */
 const yearListeners = {};
 let configListenerAttached = false;
-
+ 
 function loadConfig(){
   return new Promise((resolve)=>{
     db.collection('budget').doc('config').onSnapshot(snap=>{
@@ -543,7 +602,7 @@ async function saveConfig(){
   try{ await db.collection('budget').doc('config').set(STATE.config); return true; }
   catch(e){ console.error(e); toast('Erreur de sauvegarde'); return false; }
 }
-
+ 
 function loadYear(year){
   if(yearListeners[year]) return Promise.resolve(STATE.txByYear[year]||[]);
   return new Promise((resolve)=>{
@@ -560,7 +619,7 @@ async function saveYear(year){
   try{ await db.collection('budget').doc('tx_'+year).set({list: STATE.txByYear[year]||[]}); return true; }
   catch(e){ console.error(e); toast('Erreur de sauvegarde'); return false; }
 }
-
+ 
 async function exportAllData(){
   const data = {exportedAt: new Date().toISOString(), config: STATE.config, transactions: {}};
   try{
@@ -594,7 +653,7 @@ async function importAllData(file){
     toast('Données importées');
   }catch(e){ console.error(e); toast('Erreur pendant l\'import'); }
 }
-
+ 
 function allCategories(){ return [...STATE.config.categories, UNCAT_DEP, UNCAT_REV]; }
 function catById(id){ return allCategories().find(c=>c.id===id); }
 function accById(id){ return STATE.config.accounts.find(a=>a.id===id); }
@@ -609,7 +668,7 @@ function defaultSourceAccountForCategory(catId){
   const scopeAccs = STATE.config.accounts.filter(a=>ownerOf(a)===ownerOf(cat));
   return (scopeAccs[0] || STATE.config.accounts[0] || {}).id || null;
 }
-
+ 
 /* ============================= CALCULS BUDGET ============================= */
 // Icônes & couleurs (aspect visuel)
 const GROUP_COLOR_MAP = {
@@ -637,14 +696,14 @@ function categoryIcon(cat){
 function iconChip(cat){
   return `<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:7px;background:${groupColor(cat.group||'Autres')}22;font-size:13px;margin-right:2px;">${categoryIcon(cat)}</span>`;
 }
-
+ 
 // Report d'une échéance d'une année sur l'autre (garder en épargne / reporter)
 function effectiveAnnual(cat, year){
   const prev = cat.yearlyRollover && cat.yearlyRollover[year-1];
   const bump = (prev && prev.choice==='report') ? Number(prev.amount) : 0;
   return Number(cat.annual||0) + bump;
 }
-
+ 
 // Montant mensuel de base pour une catégorie mensuelle, en tenant compte d'un changement programmé
 function baseMonthlyAmount(cat, year, month){
   const key = monthKey(year, month);
@@ -663,7 +722,7 @@ function isScheduledChangeActive(cat, key){
   if(sc.toKey && key > sc.toKey) return false;
   return true;
 }
-
+ 
 // Cible cumulée théorique à une date donnée, pour une catégorie
 function cibleCumulee(cat, date){
   const y = date.getFullYear();
@@ -869,7 +928,7 @@ function setDashboardAccountFilter(ids){
   try { localStorage.setItem('dashboardAccounts', JSON.stringify(ids)); } catch(e){}
 }
 function renderAccountBarChart(accounts, year, month){
-  if(!accounts.length) return `<div class="empty-state" style="padding:16px;"><p>Sélectionnez au moins un compte ci-dessus.</p></div>`;
+  if(!accounts.length) return `<div class="empty-state" style="padding:16px;"><p>Sélectionnez au moins un compte.</p></div>`;
   const data = accounts.map(a=>({
     id: a.id,
     name: a.name,
@@ -881,25 +940,25 @@ function renderAccountBarChart(accounts, year, month){
     const hReel = clamp((Math.max(d.reel,0)/max)*100, d.reel>0.5?4:0, 100);
     const hPrevu = clamp((Math.max(d.prevu,0)/max)*100, d.prevu>0.5?4:0, 100);
     const ok = d.reel >= d.prevu;
-    return `<div style="flex:1;min-width:70px;display:flex;flex-direction:column;align-items:center;gap:6px;">
-      <div style="display:flex;gap:5px;align-items:flex-end;height:130px;">
-        <div style="width:22px;height:130px;background:#EDEAE0;border-radius:6px 6px 0 0;display:flex;align-items:flex-end;overflow:hidden;" title="Réel : ${fmt(d.reel)}">
-          <div style="width:100%;height:${hReel}%;background:${ok?'var(--accent)':'#D96C6C'};border-radius:6px 6px 0 0;transition:height .4s ease;"></div>
+    return `<div class="acct-prevu-label" data-acc-id="${d.id}" style="flex:1;min-width:76px;display:flex;flex-direction:column;align-items:center;gap:7px;cursor:pointer;">
+      <div class="num" style="font-size:13.5px;font-weight:600;white-space:nowrap;">${fmt0(d.reel)}</div>
+      <div style="display:flex;gap:6px;align-items:flex-end;height:120px;">
+        <div style="width:28px;height:120px;background:#EDEAE0;border-radius:8px 8px 0 0;display:flex;align-items:flex-end;overflow:hidden;" title="Sur le compte : ${fmt0(d.reel)}">
+          <div style="width:100%;height:${hReel}%;background:${ok?'var(--accent)':'#D96C6C'};border-radius:8px 8px 0 0;transition:height .4s ease;"></div>
         </div>
-        <div class="acct-prevu-bar" data-acc-id="${d.id}" style="width:22px;height:130px;background:#EDEAE0;border-radius:6px 6px 0 0;display:flex;align-items:flex-end;overflow:hidden;cursor:pointer;" title="À prévoir : ${fmt(d.prevu)} — cliquer pour le détail">
-          <div style="width:100%;height:${hPrevu}%;background:#C9B98A;border-radius:6px 6px 0 0;transition:height .4s ease;"></div>
+        <div class="acct-prevu-bar" data-acc-id="${d.id}" style="width:28px;height:120px;background:#EDEAE0;border-radius:8px 8px 0 0;display:flex;align-items:flex-end;overflow:hidden;" title="À prévoir : ${fmt0(d.prevu)}">
+          <div style="width:100%;height:${hPrevu}%;background:#C9B98A;border-radius:8px 8px 0 0;transition:height .4s ease;"></div>
         </div>
       </div>
-      <div class="acct-prevu-label" data-acc-id="${d.id}" style="font-size:10px;color:var(--ink-faint);text-align:center;white-space:nowrap;cursor:pointer;" title="Voir le détail du montant à prévoir">${fmt(d.reel)} / <u>${fmt(d.prevu)}</u></div>
-      <div style="font-size:10.5px;font-weight:600;color:var(--ink-soft);text-align:center;max-width:88px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;" title="${d.name}">${d.name}</div>
+      <div style="font-size:12px;font-weight:600;text-align:center;max-width:96px;line-height:1.25;word-break:break-word;" title="${d.name}">${d.name}</div>
+      <div style="font-size:11.5px;font-weight:700;color:${ok?'var(--good)':'var(--bad)'};">${ok?'✓ +'+fmt0(d.reel-d.prevu):'−'+fmt0(d.prevu-d.reel)}</div>
     </div>`;
   }).join('');
   return `
-    <div style="display:flex;gap:16px;align-items:flex-end;overflow-x:auto;padding-bottom:4px;">${groups}</div>
-    <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:11px;color:var(--ink-soft);">
-      <div><span style="display:inline-block;width:10px;height:10px;background:var(--accent);border-radius:3px;margin-right:5px;vertical-align:-1px;"></span>Réel (suffisant)</div>
-      <div><span style="display:inline-block;width:10px;height:10px;background:#D96C6C;border-radius:3px;margin-right:5px;vertical-align:-1px;"></span>Réel (insuffisant)</div>
-      <div><span style="display:inline-block;width:10px;height:10px;background:#C9B98A;border-radius:3px;margin-right:5px;vertical-align:-1px;"></span>À prévoir</div>
+    <div style="display:flex;gap:10px;align-items:flex-start;overflow-x:auto;padding-bottom:4px;">${groups}</div>
+    <div class="legend">
+      <span><i style="background:var(--accent)"></i>Sur le compte</span>
+      <span><i style="background:#C9B98A"></i>À prévoir ce mois</span>
     </div>
   `;
 }
@@ -918,27 +977,17 @@ function renderAccountMonthlyCard(year, month){
   }).join('');
   const shown = all.filter(a=>selectedIds.includes(a.id));
   const chart = renderAccountBarChart(shown, year, month);
-  const deltaList = shown.map(a=>{
-    const reel = soldeTheorique(a);
-    const necessaire = accountRemainingThisMonth(a, year, month);
-    const delta = reel - necessaire;
-    const owner = ownerOf(a);
-    const ownerTag = owner!=='commun' ? `<span class="owner-tag ${owner}">${OWNER_LABEL[owner]}</span>` : '';
-    return `<div class="acct-delta-row" data-acc-id="${a.id}" style="display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:12.5px;cursor:pointer;">
-      <span>${a.name} ${ownerTag}</span>
-      <span class="${delta>=0?'good':'bad'}" style="font-weight:600;">${delta>=0?'Marge de '+fmt(delta):'Il manque '+fmt(-delta)} <span style="color:var(--ink-faint);font-weight:400;">— détail</span></span>
-    </div>`;
-  }).join('');
   return `
     <div class="card accounts-card">
-      <div class="card-title">Comptes — ${MONTHS[month-1]} : réel vs à prévoir</div>
-      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">${chips}</div>
+      <div class="card-head">
+        <div class="card-title">Comptes — ${MONTHS[month-1]}</div>
+        <div class="card-hint">Touchez un compte pour le détail</div>
+      </div>
       ${chart}
-      ${deltaList ? `<div style="margin-top:14px;">${deltaList}</div>` : ''}
-      <details style="margin-top:10px;">
-        <summary style="cursor:pointer;font-size:11.5px;color:var(--ink-faint);">ℹ️ Comment lire ce graphique ?</summary>
-        <div class="helper-note" style="margin-top:6px;">« À prévoir » = ce qu'il reste à dépenser ce mois sur les catégories liées à ce compte, plus ce qui devrait déjà être mis de côté pour les échéances liées. Cliquez sur les chips en haut pour afficher/masquer un compte, ou sur sa barre « à prévoir »/son montant pour voir le détail.</div>
-      </details>
+      ${all.length>1 ? `<details class="fold plain" style="margin-top:10px;">
+        <summary>Choisir les comptes affichés (${shown.length}/${all.length})</summary>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;">${chips}</div>
+      </details>` : ''}
     </div>
   `;
 }
@@ -958,11 +1007,11 @@ function wireAccountMonthlyCardEvents(year, month){
       renderDashboard();
     };
   });
-  document.querySelectorAll('.acct-prevu-bar, .acct-prevu-label, .acct-delta-row').forEach(el=>{
+  document.querySelectorAll('.acct-prevu-label').forEach(el=>{
     el.onclick = ()=> renderAccountBreakdownModal(el.dataset.accId, year, month);
   });
 }
-
+ 
 /* ============================= RENDU : SHELL ============================= */
 function iconFor(name){
   const icons = {
@@ -974,7 +1023,7 @@ function iconFor(name){
   };
   return `<svg viewBox="0 0 24 24">${icons[name]}</svg>`;
 }
-
+ 
 function renderShell(){
   document.getElementById('app').innerHTML = `
     <div class="screen active" id="screen-dashboard"></div>
@@ -995,7 +1044,7 @@ function renderShell(){
   });
   renderAll();
 }
-
+ 
 function switchTab(tab){
   STATE.activeScreen = tab;
   document.querySelectorAll('nav.tabbar button').forEach(b=> b.classList.toggle('active', b.dataset.tab===tab));
@@ -1003,11 +1052,11 @@ function switchTab(tab){
   document.getElementById('screen-'+tab).classList.add('active');
   renderAll();
 }
-
+ 
 async function ensureYearLoaded(year){
   if(!STATE.txByYear[year]) await loadYear(year);
 }
-
+ 
 function renderAll(){
   if(STATE.activeScreen==='dashboard') renderDashboard();
   if(STATE.activeScreen==='tx') renderTx();
@@ -1015,7 +1064,7 @@ function renderAll(){
   if(STATE.activeScreen==='budget') renderBudget();
   if(STATE.activeScreen==='accounts') renderAccounts();
 }
-
+ 
 /* ============================= MODAL HELPERS ============================= */
 function openModal(title, bodyHTML, footHTML=''){
   document.getElementById('modalSheet').innerHTML = `
@@ -1033,7 +1082,7 @@ function closeModal(){
 document.getElementById('modalBackdrop').addEventListener('click', e=>{
   if(e.target.id==='modalBackdrop') closeModal();
 });
-
+ 
 /* ============================= DASHBOARD ============================= */
 function renderAccountOverviewRows(){
   const accounts = STATE.config.accounts;
@@ -1109,6 +1158,102 @@ function renderTrendChart(){
   }).join('');
   return `<div style="display:flex;gap:6px;align-items:flex-end;">${bars}</div>`;
 }
+ 
+/* ============================= HELPERS DE LISIBILITÉ ============================= */
+function miniBar(pct, targetPct, color, cls){
+  return `<div class="gauge-track slim"><div class="gauge-fill ${cls||''}" style="width:${clamp(pct,0,100)}%;${cls?'':'background:'+color+';'}"></div>${targetPct!=null?`<div class="gauge-target" style="left:${clamp(targetPct,0,100)}%;height:14px;top:-3px;"></div>`:''}</div>`;
+}
+function stackBar(parts, max){
+  const m = Math.max(max, 1);
+  return `<div class="stackbar">${parts.filter(p=>p.v>0.5).map(p=>`<span style="width:${clamp(p.v/m*100,0,100)}%;background:${p.color};" title="${p.label||''}"></span>`).join('')}</div>`;
+}
+function spendClass(real, cible){ return real <= cible*1.03 ? '' : (real <= cible*1.2 ? 'warn' : 'bad'); }
+ 
+function renderCategorySummaryCard(depCats, year, focusDate, todayISOv){
+  if(!depCats.length){
+    return `<div class="card wide"><div class="card-title">Dépenses par catégorie</div><div class="empty-state"><div class="em-icon">🗂️</div><p>Ajoutez des catégories dans l’onglet Budgets.</p></div></div>`;
+  }
+  const groups = {};
+  depCats.forEach(c=>{ (groups[c.group] = groups[c.group]||[]).push(c); });
+  const calc = c => ({
+    annual: catPlannedAmount(c, year),
+    cible: cibleCumulee(c, focusDate),
+    depense: sommeCategorie(year, c.id, 'depense', todayISOv)
+  });
+  const rows = Object.keys(groups).map(g=>{
+    const items = groups[g].map(c=>({c, ...calc(c)})).sort((a,b)=>b.annual-a.annual);
+    return {g, items,
+      annual: items.reduce((s,i)=>s+i.annual,0),
+      cible: items.reduce((s,i)=>s+i.cible,0),
+      depense: items.reduce((s,i)=>s+i.depense,0)};
+  }).sort((a,b)=>b.annual-a.annual);
+  const tot = rows.reduce((t,r)=>({annual:t.annual+r.annual, cible:t.cible+r.cible, depense:t.depense+r.depense}), {annual:0,cible:0,depense:0});
+  const pctOf = (v,a)=> a>0 ? v/a*100 : (v>0?100:0);
+ 
+  const groupsHTML = rows.map(r=>`
+    <details class="fold grp">
+      <summary>
+        <div class="grp-top">
+          <span class="grp-name"><i class="dot" style="background:${groupColor(r.g)}"></i>${r.g}</span>
+          <span class="grp-fig">${fmt0(r.depense)} <small>/ ${fmt0(r.annual)}</small></span>
+        </div>
+        ${miniBar(pctOf(r.depense,r.annual), r.annual>0?pctOf(r.cible,r.annual):null, groupColor(r.g), spendClass(r.depense,r.cible))}
+      </summary>
+      <div class="grp-body">
+        ${r.items.map(i=>`
+          <div class="cat-mini cat-detail-click" data-cat-id="${i.c.id}">
+            <div class="grp-top">
+              <span class="grp-name">${iconChip(i.c)}${i.c.name}</span>
+              <span class="grp-fig">${fmt0(i.depense)} <small>/ ${fmt0(i.annual)}</small></span>
+            </div>
+            ${miniBar(pctOf(i.depense,i.annual), i.annual>0?pctOf(i.cible,i.annual):null, groupColor(r.g), spendClass(i.depense,i.cible))}
+          </div>`).join('')}
+      </div>
+    </details>`).join('');
+ 
+  return `
+    <div class="card wide">
+      <div class="card-head">
+        <div class="card-title">Dépenses ${year} par catégorie</div>
+        <div class="card-hint">Touchez un groupe · le trait = où vous devriez en être</div>
+      </div>
+      <div class="grp-top" style="margin-bottom:8px;">
+        <span class="grp-name" style="font-size:16px;">Total</span>
+        <span class="grp-fig" style="font-size:15px;">${fmt0(tot.depense)} <small>/ ${fmt0(tot.annual)}</small></span>
+      </div>
+      ${miniBar(pctOf(tot.depense,tot.annual), tot.annual>0?pctOf(tot.cible,tot.annual):null, 'var(--accent)', spendClass(tot.depense,tot.cible))}
+      <div style="margin-top:8px;">${groupsHTML}</div>
+    </div>`;
+}
+ 
+function renderMonthlyBilanCard(year, month){
+  const cats = STATE.config.categories.filter(c=>c.mode==='mensuel');
+  if(!cats.length) return `<div class="card"><div class="card-title">Bilan de ${MONTHS[month-1]}</div><div class="empty-state" style="padding:20px;"><p>Aucune catégorie mensuelle.</p></div></div>`;
+  const revC = cats.filter(c=>c.type==='revenu'), depC = cats.filter(c=>c.type==='depense');
+  const revPrevu = revC.reduce((s,c)=>s+monthlyPrevu(c,year,month),0), revReel = revC.reduce((s,c)=>s+monthlyReel(c,year,month),0);
+  const depPrevu = depC.reduce((s,c)=>s+monthlyPrevu(c,year,month),0), depReel = depC.reduce((s,c)=>s+monthlyReel(c,year,month),0);
+  const key = monthKey(year, month);
+  const actions = depC.filter(c=>{
+    const d = monthlyPrevu(c,year,month) - monthlyReel(c,year,month);
+    return !(c.rollover && c.rollover[key]) && Math.abs(d) > 0.5;
+  }).length;
+  const solde = revReel - depReel;
+  return `
+    <div class="card">
+      <div class="card-title">Bilan de ${MONTHS[month-1]}</div>
+      <div class="big-num ${solde>=0?'good':'bad'}">${fmtSigned0(solde)}</div>
+      <div class="sub-note">solde du mois (reçu − dépensé)</div>
+      <div class="fc-row"><span>Revenus</span><b class="good">${fmt0(revReel)} <small style="color:var(--ink-faint);font-weight:500;">/ ${fmt0(revPrevu)}</small></b></div>
+      ${miniBar(revPrevu>0?revReel/revPrevu*100:(revReel>0?100:0), null, 'var(--good)')}
+      <div class="fc-row"><span>Dépenses</span><b>${fmt0(depReel)} <small style="color:var(--ink-faint);font-weight:500;">/ ${fmt0(depPrevu)}</small></b></div>
+      ${miniBar(depPrevu>0?depReel/depPrevu*100:(depReel>0?100:0), null, 'var(--accent)', depReel<=depPrevu?'':(depReel<=depPrevu*1.2?'warn':'bad'))}
+      <details class="fold plain" style="margin-top:16px;">
+        <summary>${actions?`<span class="badge-count">${actions}</span> `:''}Détail, ajustements et excédents</summary>
+        <div style="margin-top:8px;">${renderMonthlyBilanRows(year, month)}</div>
+      </details>
+    </div>`;
+}
+ 
 function renderDashboard(){
   const el = document.getElementById('screen-dashboard');
   const year = STATE.currentYear;
@@ -1116,13 +1261,13 @@ function renderDashboard(){
   const focusDate = (year===new Date().getFullYear() && month===new Date().getMonth()+1)
       ? new Date() : new Date(year, month-1, Math.min(lastDayOfMonth(year,month), new Date().getDate()));
   const todayISOv = todayISO();
-
+ 
   const accounts = STATE.config.accounts;
   const totalSolde = accounts.reduce((s,a)=>s+soldeTheorique(a),0);
-
+ 
   const depCats = STATE.config.categories.filter(c=>c.type==='depense');
   const revCats = STATE.config.categories.filter(c=>c.type==='revenu');
-
+ 
   // enveloppes réservées : catégories à échéance, montant qui devrait être mis de côté et pas encore dépensé
   let totalReserve = 0;
   depCats.filter(c=>c.mode==='echeance').forEach(c=>{
@@ -1131,16 +1276,17 @@ function renderDashboard(){
     totalReserve += Math.max(0, cible - depense);
   });
   const disponible = totalSolde - totalReserve;
-
+ 
   const revenusYTD = revCats.reduce((s,c)=>s+sommeCategorie(year,c.id,'revenu',todayISOv),0);
   const depensesYTD = depCats.reduce((s,c)=>s+sommeCategorie(year,c.id,'depense',todayISOv),0);
-
-  const gaugesHTML = groupAndRenderGauges(depCats, year, focusDate, todayISOv);
+ 
+  const catSummaryHTML = renderCategorySummaryCard(depCats, year, focusDate, todayISOv);
   const forecastHTML = renderYearEndForecast(year, month);
-  const bilanHTML = renderMonthlyBilanRows(year, month);
+  const bilanHTML = renderMonthlyBilanCard(year, month);
+  const heroMax = Math.max(revenusYTD, depensesYTD, 1);
   const echeanceReconcileHTML = renderEcheanceReconciliationCard(year);
   const pendingTransfersHTML = renderPendingTransfersCard();
-
+ 
   el.innerHTML = `
     <div class="topbar">
       <div class="eyebrow">Vue d'ensemble</div>
@@ -1158,57 +1304,32 @@ function renderDashboard(){
     <main>
       <div class="hero-card">
         <div class="card-title">Argent réellement disponible</div>
-        <div class="hero-amount">${fmt(disponible)}</div>
-        <div class="hero-sub">Solde théorique de tous les comptes (${fmt(totalSolde)}), moins ce qu'il faut déjà avoir mis de côté pour les échéances à venir (${fmt(totalReserve)}).</div>
-        <div class="hero-split">
-          <div><div class="lbl">Revenus reçus (${year})</div><div class="val">${fmt(revenusYTD)}</div></div>
-          <div><div class="lbl">Dépensé (${year})</div><div class="val">${fmt(depensesYTD)}</div></div>
+        <div class="hero-amount">${fmt0(disponible)}</div>
+        <div class="hero-sub">${fmt0(totalSolde)} sur les comptes · ${fmt0(totalReserve)} déjà à mettre de côté</div>
+        <div class="hero-bars">
+          <div class="hb"><span>Reçu ${year}</span><div class="hb-track"><i style="width:${revenusYTD/heroMax*100}%;background:#7FD1AE;"></i></div><b>${fmt0(revenusYTD)}</b></div>
+          <div class="hb"><span>Dépensé</span><div class="hb-track"><i style="width:${depensesYTD/heroMax*100}%;background:#E3B866;"></i></div><b>${fmt0(depensesYTD)}</b></div>
         </div>
-        <div style="margin-top:14px;font-size:12.5px;color:#B9D2C7;">${coachMessage(revenusYTD, depensesYTD)}</div>
+        <div class="hero-foot">${coachMessage(revenusYTD, depensesYTD)}</div>
       </div>
-
-      <div class="card">
-        <div class="card-title">Tendance des dépenses — 6 derniers mois</div>
-        ${renderTrendChart()}
-      </div>
-
+ 
       ${echeanceReconcileHTML}
       ${pendingTransfersHTML}
-
-      <div class="stat-row">
-        <div class="stat-box">
-          <div class="lbl">Épargne réelle ${year}</div>
-          <div class="val ${revenusYTD-depensesYTD>=0?'good':'bad'}">${fmtSigned(revenusYTD-depensesYTD)}</div>
-        </div>
-        <div class="stat-box">
-          <div class="lbl">Économisé via budgets</div>
-          <div class="val good">${fmt(totalEpargneViaBudgets())}</div>
-        </div>
-      </div>
-
+ 
       ${renderAccountMonthlyCard(year, month)}
-
-      <div class="card">
-        <div class="card-title">Suivi par catégorie — cumulé au ${new Date().toLocaleDateString('fr-FR')}</div>
-        ${forecastHTML}
-        ${gaugesHTML}
-        <details style="margin-top:10px;">
-          <summary style="cursor:pointer;font-size:11.5px;color:var(--ink-faint);">ℹ️ Comment lire ces jauges ?</summary>
-          <div class="helper-note" style="margin-top:6px;">Le trait vertical indique ce que vous devriez avoir dépensé (ou mis de côté) à ce jour. La barre pleine, c'est le réel.</div>
-        </details>
-      </div>
-
-      <div class="card">
-        <div class="card-title">Bilan du mois — ${MONTHS[month-1]} · prévu vs réel</div>
-        ${bilanHTML}
-        <details style="margin-top:10px;">
-          <summary style="cursor:pointer;font-size:11.5px;color:var(--ink-faint);">ℹ️ À quoi ça sert ?</summary>
-          <div class="helper-note" style="margin-top:6px;">C'est ici que vous répartissez un excédent (économies ou report sur le mois suivant), et que vous ajustez un revenu variable comme un salaire.</div>
-        </details>
+ 
+      ${catSummaryHTML}
+ 
+      ${forecastHTML}
+      ${bilanHTML}
+ 
+      <div class="card wide">
+        <div class="card-title">Dépenses — 6 derniers mois</div>
+        ${renderTrendChart()}
       </div>
     </main>
   `;
-
+ 
   document.getElementById('yearPrev').onclick = async ()=>{ STATE.currentYear--; await ensureYearLoaded(STATE.currentYear); renderDashboard(); };
   document.getElementById('yearNext').onclick = async ()=>{ STATE.currentYear++; await ensureYearLoaded(STATE.currentYear); renderDashboard(); };
   document.getElementById('monthPrev').onclick = ()=>{ STATE.currentMonth = STATE.currentMonth<=1?12:STATE.currentMonth-1; renderDashboard(); };
@@ -1218,7 +1339,7 @@ function renderDashboard(){
   wireAccountMonthlyCardEvents(year, month);
   wireGaugeItemEvents(year, month);
 }
-
+ 
 // Ce qu'il reste à recevoir/dépenser sur les mois restants de l'année pour une catégorie mensuelle
 // (le mois en cours ne compte que pour la part pas encore réalisée, les mois suivants comptent en entier).
 function forecastRemainingMensuel(cat, year, month){
@@ -1238,7 +1359,7 @@ function echeanceForecastRow(c, type, year){
   const remaining = Math.max(0, effectiveAnnual(c, year) - spent);
   return `<div style="display:flex;justify-content:space-between;align-items:center;font-size:12.5px;padding:5px 0;border-bottom:1px solid var(--line);">
     <span>${iconChip(c)}${c.name} <span style="color:var(--ink-faint);">— échéance ${MONTHS[c.dueMonth-1]}</span></span>
-    <span class="${type==='revenu'?'good':'bad'}" style="font-weight:600;">${type==='revenu'?'+':'−'}${fmt(remaining)}</span>
+    <span class="${type==='revenu'?'good':'bad'}" style="font-weight:600;">${type==='revenu'?'+':'−'}${fmt0(remaining)}</span>
   </div>`;
 }
 function renderYearEndForecast(year, month){
@@ -1250,13 +1371,13 @@ function renderYearEndForecast(year, month){
   const revEcheance = allRev.filter(c=>c.mode==='echeance');
   const depMensuel = allDep.filter(c=>c.mode==='mensuel');
   const depEcheance = allDep.filter(c=>c.mode==='echeance');
-
+ 
   const revRealized = allRev.reduce((s,c)=> s + sommeCategorie(year, c.id, 'revenu', todayISO()), 0);
   const depRealized = allDep.reduce((s,c)=> s + sommeCategorie(year, c.id, 'depense', todayISO()), 0);
-
+ 
   const revRemainingMensuel = revMensuel.reduce((s,c)=> s + forecastRemainingMensuel(c, year, month), 0);
   const depRemainingMensuel = depMensuel.reduce((s,c)=> s + forecastRemainingMensuel(c, year, month), 0);
-
+ 
   const orderByUpcoming = c => (c.dueMonth < month ? c.dueMonth+12 : c.dueMonth);
   const revEcheanceRemaining = revEcheance
     .filter(c=> effectiveAnnual(c,year) - sommeCategorie(year,c.id,'revenu',todayISO()) > 0.5)
@@ -1266,31 +1387,30 @@ function renderYearEndForecast(year, month){
     .sort((a,b)=> orderByUpcoming(a)-orderByUpcoming(b));
   const revEcheanceTotal = revEcheanceRemaining.reduce((s,c)=> s+Math.max(0, effectiveAnnual(c,year)-sommeCategorie(year,c.id,'revenu',todayISO())), 0);
   const depEcheanceTotal = depEcheanceRemaining.reduce((s,c)=> s+Math.max(0, effectiveAnnual(c,year)-sommeCategorie(year,c.id,'depense',todayISO())), 0);
-
+ 
   const revForecast = revRealized + revRemainingMensuel + revEcheanceTotal;
   const depForecast = depRealized + depRemainingMensuel + depEcheanceTotal;
   const soldeForecast = revForecast - depForecast;
-
+ 
   const rows = revEcheanceRemaining.map(c=>echeanceForecastRow(c,'revenu',year)).join('')
     + depEcheanceRemaining.map(c=>echeanceForecastRow(c,'depense',year)).join('');
-
+ 
+  const revRest = revRemainingMensuel + revEcheanceTotal;
+  const depRest = depRemainingMensuel + depEcheanceTotal;
+  const mx = Math.max(revForecast, depForecast, 1);
+  const nEch = revEcheanceRemaining.length + depEcheanceRemaining.length;
+  const echTotal = depEcheanceTotal; // montant des échéances de dépenses à venir
   return `
-    <div class="forecast-yearend" style="margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid var(--line);">
-      <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:10px;">
-        <div>
-          <div style="font-size:12px;color:var(--ink-faint);">Prévisionnel au 31 décembre ${year}</div>
-          <div class="${soldeForecast>=0?'good':'bad'}" style="font-size:24px;font-weight:700;">${fmtSigned(soldeForecast)}</div>
-        </div>
-        <div style="display:flex;gap:18px;font-size:12.5px;">
-          <div><div style="color:var(--ink-faint);">Revenus prévus (total)</div><div class="good" style="font-weight:600;">${fmt(revForecast)}</div></div>
-          <div><div style="color:var(--ink-faint);">Dépenses prévues (total)</div><div class="bad" style="font-weight:600;">${fmt(depForecast)}</div></div>
-        </div>
-      </div>
-      ${rows ? `<div style="margin-top:12px;"><div class="mini-group-label">Échéances restant à venir</div>${rows}</div>` : ''}
-      <details style="margin-top:8px;">
-        <summary style="cursor:pointer;font-size:11.5px;color:var(--ink-faint);">ℹ️ Comment c'est calculé ?</summary>
-        <div class="helper-note" style="margin-top:6px;">Ce qui a déjà été reçu/dépensé cette année, plus ce qui reste prévu sur les mois restants pour les catégories mensuelles, plus les échéances annuelles qui n'ont pas encore eu lieu (ou pas encore réglées).</div>
-      </details>
+    <div class="card">
+      <div class="card-title">Fin d'année ${year}</div>
+      <div class="big-num ${soldeForecast>=0?'good':'bad'}">${fmtSigned0(soldeForecast)}</div>
+      <div class="sub-note">d'économies prévues au 31 décembre</div>
+      <div class="fc-row"><span>Revenus</span><b class="good">${fmt0(revForecast)}</b></div>
+      ${stackBar([{v:revRealized,color:'var(--good)',label:'Déjà reçu'},{v:revRest,color:'#BFE0CB',label:'À venir'}], mx)}
+      <div class="fc-row"><span>Dépenses</span><b>${fmt0(depForecast)}</b></div>
+      ${stackBar([{v:depRealized,color:'var(--gold)',label:'Déjà dépensé'},{v:depRest,color:'#EAD9B8',label:'À venir'}], mx)}
+      <div class="legend"><span><i style="background:var(--ink-soft)"></i>foncé : déjà fait</span><span><i style="background:#D8D3C4"></i>clair : à venir</span></div>
+      ${rows ? `<details class="fold plain" style="margin-top:12px;"><summary>${nEch} échéance${nEch>1?'s':''} à venir${echTotal>0?' · '+fmt0(echTotal):''}</summary><div style="margin-top:6px;">${rows}</div></details>` : ''}
     </div>
   `;
 }
@@ -1360,7 +1480,7 @@ function groupAndRenderGauges(depCats, year, focusDate, todayISOv){
   });
   return html || '<div class="empty-state"><div class="em-icon">🗂️</div><p>Ajoutez des catégories dans l’onglet Budgets.</p></div>';
 }
-
+ 
 function renderMonthlyBilanRows(year, month){
   const cats = STATE.config.categories.filter(c=>c.mode==='mensuel');
   if(!cats.length) return `<div class="empty-state" style="padding:20px;"><p>Aucune catégorie mensuelle.</p></div>`;
@@ -1369,7 +1489,7 @@ function renderMonthlyBilanRows(year, month){
   const revGroups = {moi:[], amelia:[], commun:[]};
   revCats.forEach(c=> (revGroups[ownerOf(c)] = revGroups[ownerOf(c)]||[]).push(c));
   const revGroupLabel = {moi:'Scott', amelia:'Amélia', commun:'Communs'};
-
+ 
   const revHTML = ['moi','amelia','commun'].filter(o=>revGroups[o].length).map(o=>
     `<div class="mini-group-label">${revGroupLabel[o]}</div>`
     + revGroups[o].map(c=>bilanRevenuRow(c,year,month)).join('')
@@ -1377,7 +1497,7 @@ function renderMonthlyBilanRows(year, month){
   const depHTML = depCats.length
     ? depCats.map(c=>bilanDepenseRow(c,year,month)).join('')
     : `<div class="empty-state" style="padding:14px 4px;"><p>Aucune dépense mensuelle.</p></div>`;
-
+ 
   return `
     <div class="bilan-grid">
       <div class="bilan-col">
@@ -1440,7 +1560,7 @@ function bilanDepenseRow(c, year, month){
     <span class="link override-edit" data-cat="${c.id}" style="font-size:12px;">✎ Ajuster le prévu de ${MONTHS[month-1]}</span>
   </div>`;
 }
-
+ 
 function echeancesAReconcilier(year){
   const today = new Date();
   if(year !== today.getFullYear()) return [];
@@ -1488,7 +1608,7 @@ function renderEcheanceReconciliationCard(year){
     <div class="helper-note">Ces échéances sont passées cette année — dis-nous quoi faire de l'écart avant de passer à autre chose.</div>
   `;
 }
-
+ 
 /* ---- Virements à faire (suite à une décision "Épargne") ---- */
 function pendingTransfers(){
   const list = [];
@@ -1632,7 +1752,7 @@ function wireMonthlyBilanEvents(year, month){
     };
   });
 }
-
+ 
 function openOverrideModal(cat, year, month){
   const key = monthKey(year, month);
   const current = (cat.overrides && cat.overrides[key]!=null) ? cat.overrides[key] : '';
@@ -1654,17 +1774,17 @@ function openOverrideModal(cat, year, month){
     renderDashboard();
   };
 }
-
+ 
 /* ============================= MOUVEMENTS (TRANSACTIONS) ============================= */
 function renderTx(){
   const el = document.getElementById('screen-tx');
   const year = STATE.currentYear;
   const list = (STATE.txByYear[year]||[]).slice().sort((a,b)=> b.date.localeCompare(a.date));
   const filtered = STATE.txFilterMonth==='all' ? list : list.filter(t=> new Date(t.date).getMonth()+1 === Number(STATE.txFilterMonth));
-
+ 
   const monthOptions = ['<option value="all">Toute l’année</option>']
     .concat(MONTHS.map((m,i)=>`<option value="${i+1}" ${STATE.txFilterMonth==String(i+1)?'selected':''}>${m.charAt(0).toUpperCase()+m.slice(1)}</option>`)).join('');
-
+ 
   el.innerHTML = `
     <div class="topbar">
       <div class="eyebrow">Journal</div>
@@ -1721,7 +1841,7 @@ function renderTx(){
     </main>
     <input type="file" id="csvFileInput" accept=".csv" style="display:none">
   `;
-
+ 
   document.getElementById('yearPrevTx').onclick = async ()=>{ STATE.currentYear--; await ensureYearLoaded(STATE.currentYear); renderTx(); };
   document.getElementById('yearNextTx').onclick = async ()=>{ STATE.currentYear++; await ensureYearLoaded(STATE.currentYear); renderTx(); };
   document.getElementById('monthFilter').onchange = (e)=>{ STATE.txFilterMonth = e.target.value; renderTx(); };
@@ -1729,7 +1849,7 @@ function renderTx(){
   document.getElementById('importCsvBtn').onclick = ()=> document.getElementById('csvFileInput').click();
   document.getElementById('virementBtn').onclick = ()=> openVirementModal();
   document.getElementById('csvFileInput').onchange = handleCsvFile;
-
+ 
   el.querySelectorAll('.edit-tx').forEach(b=> b.onclick = (e)=>{
     const id = e.target.closest('.tx-row').dataset.id;
     const t = (STATE.txByYear[year]||[]).find(x=>x.id===id);
@@ -1743,7 +1863,7 @@ function renderTx(){
     renderTx();
   });
 }
-
+ 
 function categoryOptions(type, selectedId){
   const cats = STATE.config.categories.filter(c=>c.type===type);
   const groups = {};
@@ -1759,7 +1879,7 @@ function categoryOptions(type, selectedId){
 function accountOptions(selectedId){
   return STATE.config.accounts.map(a=>`<option value="${a.id}" ${a.id===selectedId?'selected':''}>${a.name}</option>`).join('');
 }
-
+ 
 function openTxModal(tx=null){
   const isEdit = !!tx;
   const type = tx ? tx.type : 'depense';
@@ -1782,7 +1902,7 @@ function openTxModal(tx=null){
     ${isEdit ? '<button class="btn btn-danger" id="txDeleteBtn">Supprimer</button>' : ''}
     <button class="btn btn-primary" id="txSaveBtn">Enregistrer</button>
   `);
-
+ 
   let currentType = type;
   document.querySelectorAll('#typeSeg button').forEach(b=>{
     b.onclick = ()=>{
@@ -1791,7 +1911,7 @@ function openTxModal(tx=null){
       document.getElementById('txCategory').innerHTML = categoryOptions(currentType, null);
     };
   });
-
+ 
   document.getElementById('txSaveBtn').onclick = async ()=>{
     const amount = parseFloat(document.getElementById('txAmount').value);
     const date = document.getElementById('txDate').value;
@@ -1831,7 +1951,7 @@ function openTxModal(tx=null){
     };
   }
 }
-
+ 
 /* ---- Virement entre comptes ---- */
 function openVirementModal(){
   const accs = STATE.config.accounts;
@@ -1848,7 +1968,7 @@ function openVirementModal(){
     <label>Note (optionnel)</label>
     <input type="text" id="virNote" placeholder="ex : épargne voyage Italie">
   `, `<button class="btn btn-primary" id="virSaveBtn">Enregistrer le virement</button>`);
-
+ 
   document.getElementById('virSaveBtn').onclick = async ()=>{
     const amount = parseFloat(document.getElementById('virAmount').value);
     const date = document.getElementById('virDate').value;
@@ -1869,7 +1989,7 @@ function openVirementModal(){
     renderAll();
   };
 }
-
+ 
 /* ---- Import CSV ---- */
 function parseFRDate(v){
   if(!v) return null;
@@ -1893,7 +2013,7 @@ function guessCategory(label, type){
   const found = cats.find(c => low.includes(c.name.toLowerCase().split(' ')[0].replace(/[^a-zàâäéèêëïîôöùûüç]/gi,'')));
   return found ? found.id : (type==='revenu'?UNCAT_REV.id:UNCAT_DEP.id);
 }
-
+ 
 let csvRows = [];
 function handleCsvFile(e){
   const file = e.target.files[0];
@@ -1913,7 +2033,7 @@ function openCsvMappingModal(headers, rows){
   const dateCol = guess(['date']);
   const amountCol = guess(['montant','amount','somme']);
   const labelCol = guess(['libell','label','description','intitul']);
-
+ 
   openModal('Importer un relevé', `
     <p class="helper-note" style="margin-bottom:10px">Indiquez quelles colonnes correspondent à quoi, puis vérifiez la catégorie de chaque ligne.</p>
     <label>Colonne date</label>
@@ -1926,7 +2046,7 @@ function openCsvMappingModal(headers, rows){
     <select id="mapAccount">${accountOptions(STATE.config.accounts[0]?.id)}</select>
     <div class="helper-note">Astuce : dans la plupart des exports bancaires, les montants négatifs sont des dépenses et les positifs des revenus — c'est détecté automatiquement.</div>
   `, `<button class="btn btn-primary" id="csvNextBtn">Continuer →</button>`);
-
+ 
   document.getElementById('csvNextBtn').onclick = ()=>{
     const dc = document.getElementById('mapDate').value;
     const ac = document.getElementById('mapAmount').value;
@@ -1965,7 +2085,7 @@ function openCsvPreviewModal(){
     </table>
     </div>
   `, `<button class="btn btn-primary" id="csvImportBtn">Importer ces ${csvRows.length} lignes</button>`);
-
+ 
   document.querySelectorAll('#csvPrevBody tr').forEach(tr=>{
     tr.querySelector('.csvTypeSel').onchange = (e)=>{
       const i = tr.dataset.i;
@@ -1974,7 +2094,7 @@ function openCsvPreviewModal(){
     };
     tr.querySelector('.csvCatSel').onchange = (e)=>{ csvRows[tr.dataset.i].categoryId = e.target.value; };
   });
-
+ 
   document.getElementById('csvImportBtn').onclick = async ()=>{
     const byYear = {};
     csvRows.forEach(r=>{
@@ -1992,7 +2112,7 @@ function openCsvPreviewModal(){
     renderTx();
   };
 }
-
+ 
 /* ============================= RÉCAP ============================= */
 function totalsByOwner(year){
   const list = STATE.txByYear[year]||[];
@@ -2080,7 +2200,7 @@ function renderRecap(){
   const totDep = rows.reduce((s,r)=>s+r.dep,0);
   const owners = totalsByOwner(year);
   const currentMonthIdx = (year===new Date().getFullYear()) ? new Date().getMonth()+1 : null;
-
+ 
   const focusDate = focusDateForYear(year);
   const inScopeCat = c => scope==='tous' || categoryScopeOwner(c)===scope;
   const depCatsScope = STATE.config.categories.filter(c=>c.type==='depense' && inScopeCat(c));
@@ -2093,7 +2213,7 @@ function renderRecap(){
   const revEcart = totRev - revCibleADate;
   const breakdown = categoryBreakdown(year, scope);
   const scopeLabel = {commun:'compte commun', moi:'comptes Scott', amelia:'comptes Amélia', tous:'tout le foyer'};
-
+ 
   // --- Réel vs prévu par personne (perso + part du commun), selon le propriétaire de la catégorie ---
   const splitScott = (STATE.config.splitScott!=null ? Number(STATE.config.splitScott) : 60);
   const splitShare = {moi: splitScott/100, amelia: 1 - splitScott/100};
@@ -2111,8 +2231,8 @@ function renderRecap(){
             depPrev: comPrev+persoPrev, depReal: comReal+persoReal,
             ecoPrev: revPrev-comPrev-persoPrev, ecoReal: revReal-comReal-persoReal};
   });
-  const pairRow = (label, real, prev, cls)=>`<div class="tx-row"><div class="tx-mid"><div class="tx-cat">${label}</div><div class="tx-meta">prévu ${fmt(prev)}</div></div><div class="tx-amt ${cls||''}">${fmt(real)}</div></div>`;
-
+  const pairRow = (label, real, prev, cls)=>`<div class="tx-row"><div class="tx-mid"><div class="tx-cat">${label}</div><div class="tx-meta">prévu ${fmt0(prev)}</div></div><div class="tx-amt ${cls||''}">${fmt0(real)}</div></div>`;
+ 
   el.innerHTML = `
     <div class="topbar">
       <div class="eyebrow">Historique</div>
@@ -2124,101 +2244,119 @@ function renderRecap(){
       </div>
     </div>
     <main>
-      <div class="card-title" style="margin:2px 0 10px;">Cumul de l'année par compte</div>
-      <div class="stat-row">
-        ${['commun','moi','amelia'].map(o=>`
-          <div class="stat-box">
-            <div class="lbl">${OWNER_LABEL[o]}</div>
-            <div class="val good" style="font-size:14px;">+${fmt(owners[o].rev)}</div>
-            <div class="val bad" style="font-size:14px;margin-top:2px;">−${fmt(owners[o].dep)}</div>
-          </div>
-        `).join('')}
-      </div>
-
-      <div class="owner-section-title" style="margin-top:6px;padding-bottom:4px;border-bottom:2px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;">
-        <span style="font-size:16px;font-weight:700;">Réel ${year} par personne</span>
-        <span style="font-size:13px;font-weight:600;color:var(--ink-faint);">Commun : ${fmt(comDepReal)} / ${fmt(comDepPrev)} prévu</span>
-      </div>
-      ${personRecap.map(p=>`
-        <div class="group-header" style="display:flex;justify-content:space-between;align-items:baseline;">
-          <span>${p.o==='moi'?'Scott':'Amélia'} · ${p.pct}% du commun</span>
-          <span style="font-size:12.5px;font-weight:600;color:var(--ink-faint);">Dépenses : ${fmt(p.depReal)} / ${fmt(p.depPrev)}</span>
+      <div class="card">
+        <div class="card-head"><div class="card-title">Cumul ${year} par compte</div></div>
+        <div style="display:flex;gap:10px;align-items:flex-end;">
+          ${(()=>{ const mx = Math.max(...['commun','moi','amelia'].flatMap(o=>[owners[o].rev, owners[o].dep]), 1);
+            return ['commun','moi','amelia'].map(o=>`
+              <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:7px;">
+                <div style="display:flex;gap:6px;align-items:flex-end;height:110px;">
+                  <div style="width:26px;height:${Math.max(owners[o].rev/mx*100, owners[o].rev>0.5?4:0)}%;background:var(--good);border-radius:8px 8px 0 0;" title="Reçu ${fmt0(owners[o].rev)}"></div>
+                  <div style="width:26px;height:${Math.max(owners[o].dep/mx*100, owners[o].dep>0.5?4:0)}%;background:var(--gold);border-radius:8px 8px 0 0;" title="Dépensé ${fmt0(owners[o].dep)}"></div>
+                </div>
+                <div style="font-size:12.5px;font-weight:600;">${OWNER_LABEL[o]}</div>
+                <div class="num" style="font-size:11px;color:var(--good);">+${fmt0(owners[o].rev)}</div>
+                <div class="num" style="font-size:11px;color:var(--ink-soft);">−${fmt0(owners[o].dep)}</div>
+              </div>`).join(''); })()}
         </div>
-        <div class="card">
-          ${pairRow('Revenus reçus', p.revReal, p.revPrev, 'good')}
-          ${pairRow('Dépenses communes ('+p.pct+'%)', p.comReal, p.comPrev)}
-          ${pairRow('Dépenses perso', p.persoReal, p.persoPrev)}
-          <div class="tx-row"><div class="tx-mid"><div class="tx-cat"><b>Économies réalisées</b></div><div class="tx-meta">visées ${fmt(p.ecoPrev)}</div></div><div class="tx-amt ${p.ecoReal>=0?'good':'bad'}">${fmtSigned(p.ecoReal)}</div></div>
-        </div>
-      `).join('')}
-
+        <div class="legend"><span><i style="background:var(--good)"></i>Reçu</span><span><i style="background:var(--gold)"></i>Dépensé</span></div>
+      </div>
+ 
+      <div class="two-up">
+        ${personRecap.map(p=>{
+          const mx = Math.max(p.revReal, p.depReal, 1);
+          const c = {moi:'#3E5C76', amelia:'var(--gold)'}[p.o];
+          return `
+          <div class="card">
+            <div class="card-head"><div class="card-title">${p.o==='moi'?'Scott':'Amélia'} · réel ${year}</div></div>
+            <div class="big-num ${p.ecoReal>=0?'good':'bad'}">${fmtSigned0(p.ecoReal)}</div>
+            <div class="sub-note">d'économies réalisées · visées ${fmt0(p.ecoPrev)}</div>
+            <div style="margin-top:14px;">
+              ${stackBar([
+                {v:p.comReal, color:'var(--accent)', label:'Commun'},
+                {v:p.persoReal, color:c, label:'Perso'},
+                {v:Math.max(p.ecoReal,0), color:'#BFE0CB', label:'Économies'}
+              ], mx)}
+            </div>
+            <div class="legend">
+              <span><i style="background:var(--accent)"></i>Commun ${fmt0(p.comReal)}</span>
+              <span><i style="background:${c}"></i>Perso ${fmt0(p.persoReal)}</span>
+              <span><i style="background:#BFE0CB"></i>Épargne ${fmt0(Math.max(p.ecoReal,0))}</span>
+            </div>
+          </div>`; }).join('')}
+      </div>
+ 
       <div class="seg" style="margin-bottom:14px;">
         <button type="button" data-scope="commun" class="${scope==='commun'?'active':''}" style="padding:8px 4px;">Commun</button>
         <button type="button" data-scope="moi" class="${scope==='moi'?'active':''}" style="padding:8px 4px;">Scott</button>
         <button type="button" data-scope="amelia" class="${scope==='amelia'?'active':''}" style="padding:8px 4px;">Amélia</button>
         <button type="button" data-scope="tous" class="${scope==='tous'?'active':''}" style="padding:8px 4px;">Tout</button>
       </div>
-
+ 
       <div class="card">
         <div class="card-title">Prévision annuelle ${year} · ${scopeLabel[scope]}</div>
         <div class="gauge-item">
-          <div class="gauge-top"><div class="gauge-name">Revenus</div><div class="gauge-figures">${fmt(totRev)} / ${fmt(revPrevuAnnuel)} prévus</div></div>
+          <div class="gauge-top"><div class="gauge-name">Revenus</div><div class="gauge-figures">${fmt0(totRev)} / ${fmt0(revPrevuAnnuel)} prévus</div></div>
           <div class="gauge-track">
             <div class="gauge-fill" style="width:${revPrevuAnnuel>0?clamp(totRev/revPrevuAnnuel*100,0,100):0}%"></div>
             <div class="gauge-target" style="left:${revPrevuAnnuel>0?clamp(revCibleADate/revPrevuAnnuel*100,0,100):0}%"></div>
           </div>
-          <div class="gauge-delta ${revEcart>=0?'good':'bad'}">${revEcart>=0?'Au-dessus du rythme prévu de '+fmt(revEcart):'En retard de '+fmt(-revEcart)} à ce jour</div>
+          <div class="gauge-delta ${revEcart>=0?'good':'bad'}">${revEcart>=0?'Au-dessus du rythme prévu de '+fmt0(revEcart):'En retard de '+fmt0(-revEcart)} à ce jour</div>
         </div>
         <div class="gauge-item">
-          <div class="gauge-top"><div class="gauge-name">Dépenses</div><div class="gauge-figures">${fmt(totDep)} / ${fmt(depPrevuAnnuel)} prévues</div></div>
+          <div class="gauge-top"><div class="gauge-name">Dépenses</div><div class="gauge-figures">${fmt0(totDep)} / ${fmt0(depPrevuAnnuel)} prévues</div></div>
           <div class="gauge-track">
             <div class="gauge-fill ${totDep<=depCibleADate?'':(totDep<=depCibleADate*1.2?'warn':'bad')}" style="width:${depPrevuAnnuel>0?clamp(totDep/depPrevuAnnuel*100,0,100):0}%"></div>
             <div class="gauge-target" style="left:${depPrevuAnnuel>0?clamp(depCibleADate/depPrevuAnnuel*100,0,100):0}%"></div>
           </div>
-          <div class="gauge-delta ${depEcart>=0?'good':'bad'}">${depEcart>=0?'En avance de '+fmt(depEcart):'Dépassement de '+fmt(-depEcart)} vs cible à ce jour</div>
+          <div class="gauge-delta ${depEcart>=0?'good':'bad'}">${depEcart>=0?'En avance de '+fmt0(depEcart):'Dépassement de '+fmt0(-depEcart)} vs cible à ce jour</div>
         </div>
       </div>
-
+ 
       <div class="card">
         <div class="card-title">Répartition des dépenses ${year} par poste</div>
         ${renderDonut(breakdown)}
       </div>
-
+ 
       <div class="card">
-        <div class="card-title">Revenus &amp; dépenses — ${scopeLabel[scope]} — ${year}</div>
-        <table class="csvprev" style="width:100%;">
-          <thead><tr><th>Mois</th><th style="text-align:right">Revenus</th><th style="text-align:right">Dépenses</th><th style="text-align:right">Solde</th></tr></thead>
-          <tbody>
-            ${rows.map(r=>`
-              <tr style="${r.m===currentMonthIdx?'background:var(--surface-soft);':''}">
-                <td style="text-transform:capitalize;">${MONTHS[r.m-1]}</td>
-                <td class="num" style="text-align:right;color:var(--good);">${fmt(r.rev)}</td>
-                <td class="num" style="text-align:right;">${fmt(r.dep)}</td>
-                <td class="num" style="text-align:right;font-weight:600;color:${r.solde>=0?'var(--good)':'var(--bad)'};">${fmtSigned(r.solde)}</td>
-              </tr>
-            `).join('')}
-          </tbody>
-          <tfoot>
-            <tr style="font-weight:700;border-top:2px solid var(--line);">
-              <td>Total</td>
-              <td class="num" style="text-align:right;color:var(--good);">${fmt(totRev)}</td>
-              <td class="num" style="text-align:right;">${fmt(totDep)}</td>
-              <td class="num" style="text-align:right;color:${totRev-totDep>=0?'var(--good)':'var(--bad)'};">${fmtSigned(totRev-totDep)}</td>
-            </tr>
-          </tfoot>
-        </table>
+        <div class="card-head"><div class="card-title">Mois par mois — ${scopeLabel[scope]}</div></div>
+        ${(()=>{ const mx = Math.max(...rows.flatMap(r=>[r.rev, r.dep]), 1);
+          return `<div class="month-cols">${rows.map(r=>`
+            <div class="month-col ${r.m===currentMonthIdx?'now':''}" title="${MONTHS[r.m-1]} : reçu ${fmt0(r.rev)} · dépensé ${fmt0(r.dep)}">
+              <div class="pair">
+                <span style="height:${r.rev>0.5?Math.max(r.rev/mx*100,4):0}%;background:var(--good);"></span>
+                <span style="height:${r.dep>0.5?Math.max(r.dep/mx*100,4):0}%;background:var(--gold);"></span>
+              </div>
+              <div class="ml">${MONTHS[r.m-1].slice(0,1)}</div>
+            </div>`).join('')}</div>`; })()}
+        <div class="legend"><span><i style="background:var(--good)"></i>Reçu ${fmt0(totRev)}</span><span><i style="background:var(--gold)"></i>Dépensé ${fmt0(totDep)}</span><span><b class="${totRev-totDep>=0?'good':'bad'}" style="color:${totRev-totDep>=0?'var(--good)':'var(--bad)'};">Solde ${fmtSigned0(totRev-totDep)}</b></span></div>
+        <details class="fold plain" style="margin-top:10px;">
+          <summary>Voir le tableau chiffré</summary>
+          <table class="csvprev" style="width:100%;margin-top:6px;">
+            <thead><tr><th>Mois</th><th style="text-align:right">Revenus</th><th style="text-align:right">Dépenses</th><th style="text-align:right">Solde</th></tr></thead>
+            <tbody>
+              ${rows.map(r=>`
+                <tr style="${r.m===currentMonthIdx?'background:var(--surface-soft);':''}">
+                  <td style="text-transform:capitalize;">${MONTHS[r.m-1]}</td>
+                  <td class="num" style="text-align:right;color:var(--good);">${fmt0(r.rev)}</td>
+                  <td class="num" style="text-align:right;">${fmt0(r.dep)}</td>
+                  <td class="num" style="text-align:right;font-weight:600;color:${r.solde>=0?'var(--good)':'var(--bad)'};">${fmtSigned0(r.solde)}</td>
+                </tr>`).join('')}
+            </tbody>
+          </table>
+        </details>
       </div>
-      <div class="helper-note">Le filtre ci-dessus se base sur le compte utilisé pour chaque mouvement (réglable sur chaque compte dans l'onglet Comptes) — pas sur la catégorie. « Commun » ne montre que ce qui passe par vos comptes communs.</div>
+      <details class="fold plain"><summary>À propos du filtre Commun / Scott / Amélia</summary><div class="helper-note">Le filtre se base sur le compte utilisé pour chaque mouvement (réglable sur chaque compte dans l'onglet Comptes), pas sur la catégorie. « Commun » ne montre que ce qui passe par vos comptes communs.</div></details>
     </main>
   `;
-
+ 
   document.getElementById('recapYearPrev').onclick = async ()=>{ STATE.recapYear--; await ensureYearLoaded(STATE.recapYear); renderRecap(); };
   document.getElementById('recapYearNext').onclick = async ()=>{ STATE.recapYear++; await ensureYearLoaded(STATE.recapYear); renderRecap(); };
   el.querySelectorAll('.seg button').forEach(b=>{
     b.onclick = ()=>{ STATE.recapScope = b.dataset.scope; renderRecap(); };
   });
 }
-
+ 
 /* ============================= BUDGETS ============================= */
 function renderBudget(){
   const el = document.getElementById('screen-budget');
@@ -2226,14 +2364,14 @@ function renderBudget(){
   const rev = STATE.config.categories.filter(c=>c.type==='revenu');
   const totalDep = groupPlannedTotal(dep);
   const totalRev = groupPlannedTotal(rev);
-
+ 
   const depByOwner = {commun:[], moi:[], amelia:[]};
   dep.forEach(c=> (depByOwner[ownerOf(c)] = depByOwner[ownerOf(c)]||[]).push(c));
   const depOwnerLabel = {commun:'Dépenses communes', moi:'Dépenses de Scott', amelia:'Dépenses d’Amélia'};
   const revGroups = {moi:[], amelia:[], commun:[]};
   rev.forEach(c=> (revGroups[ownerOf(c)] = revGroups[ownerOf(c)]||[]).push(c));
   const revGroupLabel = {moi:'Revenus Scott', amelia:'Revenus d’Amélia', commun:'Revenus communs'};
-
+ 
   // --- Récap par personne : perso + part des dépenses communes ---
   const splitScott = (STATE.config.splitScott!=null ? Number(STATE.config.splitScott) : 60);
   const splitShare = {moi: splitScott/100, amelia: 1 - splitScott/100};
@@ -2248,70 +2386,118 @@ function renderBudget(){
     const depTotal = perso + partCommun;
     return {o, perso, partCommun, revenus, depTotal, eco: revenus-depTotal, pct: Math.round(splitShare[o]*100)};
   });
-
+ 
+  const year = new Date().getFullYear();
+  const depScott = personSummary[0], depAmelia = personSummary[1];
+  const depPersoScott = depScott.perso, depPersoAmelia = depAmelia.perso;
+  const planMax = Math.max(totalRev, totalDep, 1);
+  const COL = {commun:'var(--accent)', moi:'#3E5C76', amelia:'var(--gold)', eco:'#BFE0CB'};
+ 
+  const personCard = p => {
+    const mx = Math.max(p.revenus, p.depTotal, 1);
+    return `
+      <div class="card">
+        <div class="card-head">
+          <div class="card-title">${p.o==='moi'?'Scott':'Amélia'} · ${p.pct}% du commun</div>
+        </div>
+        <div class="big-num ${p.eco>=0?'good':'bad'}">${fmtSigned0(p.eco)}</div>
+        <div class="sub-note">d'économies visées sur ${fmt0(p.revenus)} de revenus</div>
+        <div style="margin-top:14px;">
+          ${stackBar([
+            {v:p.partCommun, color:COL.commun, label:'Part du commun'},
+            {v:p.perso, color:COL[p.o], label:'Perso'},
+            {v:Math.max(p.eco,0), color:COL.eco, label:'Économies'}
+          ], mx)}
+        </div>
+        <div class="legend">
+          <span><i style="background:${COL.commun}"></i>Commun ${fmt0(p.partCommun)}</span>
+          <span><i style="background:${COL[p.o]}"></i>Perso ${fmt0(p.perso)}</span>
+          <span><i style="background:${COL.eco}"></i>Épargne ${fmt0(Math.max(p.eco,0))}</span>
+        </div>
+      </div>`;
+  };
+ 
+  // un groupe de catégories = un bloc repliable avec sa part dans le total de la section
+  const foldGroup = (label, list, sectionTotal, color) => {
+    const tot = groupPlannedTotal(list);
+    const share = sectionTotal>0 ? tot/sectionTotal*100 : 0;
+    return `
+      <details class="fold grp">
+        <summary>
+          <div class="grp-top">
+            <span class="grp-name"><i class="dot" style="background:${color}"></i>${label} <small style="color:var(--ink-faint);font-weight:500;">${list.length}</small></span>
+            <span class="grp-fig">${fmt0(tot)}</span>
+          </div>
+          ${miniBar(share, null, color)}
+        </summary>
+        <div style="padding-bottom:6px;">${list.map(c=>budgetRow(c)).join('')}</div>
+      </details>`;
+  };
+  const groupBy = list => { const g={}; list.forEach(c=>(g[c.group]=g[c.group]||[]).push(c)); return g; };
+ 
+  const revSections = ['moi','amelia','commun'].filter(o=>revGroups[o].length).map(o=>`
+    <div class="card">
+      <div class="card-head"><div class="card-title">${revGroupLabel[o]}</div><div class="card-hint">${fmt0(groupPlannedTotal(revGroups[o]))} / an</div></div>
+      ${revGroups[o].map(c=>budgetRow(c)).join('')}
+    </div>`).join('') || `<div class="card">${emptyRow()}</div>`;
+ 
+  const depSections = ['commun','moi','amelia'].filter(o=>depByOwner[o].length).map(o=>{
+    const sub = groupBy(depByOwner[o]);
+    const secTotal = groupPlannedTotal(depByOwner[o]);
+    const keys = Object.keys(sub).sort((x,y)=>groupPlannedTotal(sub[y])-groupPlannedTotal(sub[x]));
+    return `
+      <div class="card">
+        <div class="card-head"><div class="card-title">${depOwnerLabel[o]}</div><div class="card-hint">${fmt0(secTotal)} / an</div></div>
+        ${keys.map(g=>foldGroup(g, sub[g], secTotal, groupColor(g))).join('')}
+      </div>`;
+  }).join('') || `<div class="card">${emptyRow()}</div>`;
+ 
   el.innerHTML = `
     <div class="topbar">
       <div class="eyebrow">Plan annuel</div>
       <h1>Budgets</h1>
     </div>
     <main>
-      <div class="stat-row">
-        <div class="stat-box"><div class="lbl">Revenus prévus / an</div><div class="val good">${fmt(totalRev)}</div></div>
-        <div class="stat-box"><div class="lbl">Dépenses prévues / an</div><div class="val">${fmt(totalDep)}</div></div>
-      </div>
-      <div class="stat-row">
-        <div class="stat-box"><div class="lbl">Épargne prévue / an</div><div class="val ${totalRev-totalDep>=0?'good':'bad'}">${fmtSigned(totalRev-totalDep)}</div></div>
-      </div>
-
-      <div class="owner-section-title" style="margin-top:6px;padding-bottom:4px;border-bottom:2px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;">
-        <span style="font-size:16px;font-weight:700;">Dépenses prévues par an</span>
-        <span style="font-size:13px;font-weight:600;color:var(--ink-faint);">Commun : ${fmt(depCommun)}</span>
-      </div>
-      ${personSummary.map(p=>`
-        <div class="group-header" style="display:flex;justify-content:space-between;align-items:baseline;">
-          <span>${p.o==='moi'?'Scott':'Amélia'} · ${p.pct}% du commun</span>
-          <span style="font-size:12.5px;font-weight:600;color:var(--ink-faint);">Dépenses : ${fmt(p.depTotal)}</span>
+      <div class="card">
+        <div class="card-title">Plan ${year}</div>
+        <div class="big-num ${totalRev-totalDep>=0?'good':'bad'}">${fmtSigned0(totalRev-totalDep)}</div>
+        <div class="sub-note">d'épargne prévue sur l'année</div>
+        <div class="fc-row"><span>Revenus</span><b class="good">${fmt0(totalRev)}</b></div>
+        ${stackBar([{v:totalRev,color:'var(--good)',label:'Revenus'}], planMax)}
+        <div class="fc-row"><span>Dépenses</span><b>${fmt0(totalDep)}</b></div>
+        ${stackBar([
+          {v:depCommun, color:COL.commun, label:'Commun'},
+          {v:depPersoScott, color:COL.moi, label:'Scott'},
+          {v:depPersoAmelia, color:COL.amelia, label:'Amélia'}
+        ], planMax)}
+        <div class="legend">
+          <span><i style="background:${COL.commun}"></i>Commun ${fmt0(depCommun)}</span>
+          <span><i style="background:${COL.moi}"></i>Scott ${fmt0(depPersoScott)}</span>
+          <span><i style="background:${COL.amelia}"></i>Amélia ${fmt0(depPersoAmelia)}</span>
         </div>
-        <div class="card">
-          <div class="tx-row"><div class="tx-mid"><div class="tx-cat">Revenus prévus</div></div><div class="tx-amt good">${fmt(p.revenus)}</div></div>
-          <div class="tx-row"><div class="tx-mid"><div class="tx-cat">Dépenses communes (${p.pct}%)</div></div><div class="tx-amt">${fmt(p.partCommun)}</div></div>
-          <div class="tx-row"><div class="tx-mid"><div class="tx-cat">Dépenses perso</div></div><div class="tx-amt">${fmt(p.perso)}</div></div>
-          <div class="tx-row"><div class="tx-mid"><div class="tx-cat"><b>Économies visées</b></div></div><div class="tx-amt ${p.eco>=0?'good':'bad'}">${fmtSigned(p.eco)}</div></div>
-        </div>
-      `).join('')}
-      <div class="card" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12.5px;">
-        <span>Répartition du commun : Scott</span>
-        <input type="number" id="splitScott" min="0" max="100" step="1" value="${splitScott}" style="width:70px;">
-        <span>% · Amélia ${100-splitScott}%</span>
       </div>
-
+ 
+      <div class="two-up">
+        ${personCard(depScott)}
+        ${personCard(depAmelia)}
+      </div>
+ 
+      <details class="fold plain" style="margin-bottom:14px;">
+        <summary>Répartition du commun : Scott ${splitScott}% · Amélia ${100-splitScott}%</summary>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;margin-top:8px;">
+          <span>Part de Scott</span>
+          <input type="number" id="splitScott" min="0" max="100" step="1" value="${splitScott}" style="width:80px;">
+          <span>%</span>
+        </div>
+      </details>
+ 
       <button class="btn btn-primary btn-block" id="addCatBtn" style="margin-bottom:16px;">+ Ajouter une catégorie</button>
-
-      ${['moi','amelia','commun'].filter(o=>revGroups[o].length).map(o=>`
-        <div class="group-header" style="display:flex;justify-content:space-between;align-items:baseline;">
-          <span>${revGroupLabel[o]}</span>
-          <span style="font-size:12.5px;font-weight:600;color:var(--ink-faint);">Prévu : ${fmt(groupPlannedTotal(revGroups[o]))}</span>
-        </div>
-        <div class="card">${revGroups[o].map(c=>budgetRow(c)).join('')}</div>
-      `).join('') || `<div class="group-header">Revenus</div>${emptyRow()}`}
-
-      ${['commun','moi','amelia'].filter(o=>depByOwner[o].length).map(o=>{
-        const subGroups = {};
-        depByOwner[o].forEach(c=>(subGroups[c.group]=subGroups[c.group]||[]).push(c));
-        return `
-          <div class="owner-section-title" style="margin-top:26px;padding-bottom:4px;border-bottom:2px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;">
-            <span style="font-size:16px;font-weight:700;">${depOwnerLabel[o]}</span>
-            <span style="font-size:13px;font-weight:600;color:var(--ink-faint);">Prévu : ${fmt(groupPlannedTotal(depByOwner[o]))}</span>
-          </div>
-          ${Object.keys(subGroups).map(g=>`
-            <div class="group-header" style="display:flex;justify-content:space-between;align-items:baseline;">
-              <span>${g}</span>
-              <span style="font-size:12.5px;font-weight:600;color:var(--ink-faint);">Prévu : ${fmt(groupPlannedTotal(subGroups[g]))}</span>
-            </div>
-            <div class="card">${subGroups[g].map(c=>budgetRow(c)).join('')}</div>
-          `).join('')}
-        `;
-      }).join('') || `<div class="group-header">Dépenses</div>${emptyRow()}`}
+ 
+      <div class="sec-title"><span>Revenus</span><span>${fmt0(totalRev)}</span></div>
+      ${revSections}
+ 
+      <div class="sec-title"><span>Dépenses</span><span>${fmt0(totalDep)}</span></div>
+      ${depSections}
     </main>
   `;
   document.getElementById('splitScott').onchange = async (e)=>{
@@ -2348,23 +2534,19 @@ function budgetRow(c){
   const isPonctuel = c.mode==='mensuel' && Number(c.annual||0)===0 && c.scheduledChange && c.scheduledChange.toKey;
   const hasSched = c.scheduledChange && c.scheduledChange.fromKey && !isPonctuel;
   const hasStart = !isPonctuel && !!c.startKey;
-  const tag = isPonctuel ? ' <span class="owner-tag amelia">ponctuel</span>' : (hasSched ? ' <span class="owner-tag amelia">changement programmé</span>' : '')
-    + (hasStart ? ` <span class="owner-tag amelia">depuis ${formatMonthKey(c.startKey)}</span>` : '');
+  const tag = isPonctuel ? ' <span class="owner-tag amelia">ponctuel</span>' : (hasSched ? ' <span class="owner-tag amelia">changement</span>' : '')
+    + (hasStart ? ` <span class="owner-tag amelia">dès ${formatMonthKey(c.startKey)}</span>` : '');
   const meta = isPonctuel
-    ? `Ponctuel · ${fmt(c.scheduledChange.amount)}/mois de ${c.scheduledChange.fromKey} à ${c.scheduledChange.toKey}`
-    : (c.mode==='mensuel' ? 'Lissé sur l’année · '+fmt(eff/12)+'/mois' : 'Échéance en '+MONTHS[c.dueMonth-1]+' · à provisionner '+fmt(mensualiteConseillee(c,y))+'/mois')
-      + (hasStart ? ` · démarre en ${formatMonthKey(c.startKey)}, sans fin` : '');
+    ? `${fmt0(c.scheduledChange.amount)}/mois · ${c.scheduledChange.fromKey} → ${c.scheduledChange.toKey}`
+    : (c.mode==='mensuel' ? fmt0(eff/12)+'/mois' : 'Échéance '+MONTHS[c.dueMonth-1]+' · '+fmt0(mensualiteConseillee(c,y))+'/mois');
   const acc = c.accountId ? accById(c.accountId) : null;
-  const accountMeta = acc
-    ? `<div class="tx-meta" style="margin-top:2px;color:var(--accent);">🔗 ${acc.name}</div>`
-    : `<div class="tx-meta" style="margin-top:2px;color:var(--ink-faint);">⚠️ Aucun compte associé</div>`;
+  const accTxt = acc ? `<span style="color:var(--accent);">🔗 ${acc.name}</span>` : `<span>⚠️ sans compte</span>`;
   return `<div class="tx-row cat-row" data-id="${c.id}" style="cursor:pointer;">
     <div class="tx-mid">
-      <div class="tx-cat">${iconChip(c)}${c.name} ${owner!=='commun'?`<span class="owner-tag ${owner}">${OWNER_LABEL[owner]}</span>`:''}${tag}</div>
-      <div class="tx-meta">${meta}</div>
-      ${accountMeta}
+      <div class="tx-cat">${iconChip(c)}${c.name}${owner!=='commun'?` <span class="owner-tag ${owner}">${OWNER_LABEL[owner]}</span>`:''}${tag}</div>
+      <div class="tx-meta">${meta} · ${accTxt}</div>
     </div>
-    <div class="tx-amt">${fmt(catPlannedAmount(c))}</div>
+    <div class="tx-amt">${fmt0(catPlannedAmount(c))}</div>
   </div>`;
 }
 function openCategoryModal(c=null){
@@ -2399,14 +2581,14 @@ function openCategoryModal(c=null){
       ${STATE.config.accounts.map(a=>`<option value="${a.id}" ${c&&c.accountId===a.id?'selected':''}>${a.name}</option>`).join('')}
     </select>
     <div class="helper-note">Utile pour savoir combien un compte précis doit contenir (ex : Voyage → Compte commun épargne).</div>
-
+ 
     <label>Durée</label>
     <div class="seg" id="catDurationSeg">
       <button type="button" data-duration="permanent" class="active">Permanent</button>
       <button type="button" data-duration="ponctuel">Ponctuel (nouveau)</button>
     </div>
     <div class="helper-note" id="durationHelp" style="margin-top:6px;"></div>
-
+ 
     <div id="permanentWrap">
       <div class="field-row">
         <div>
@@ -2454,7 +2636,7 @@ function openCategoryModal(c=null){
         <span class="link" id="catSchedClear" style="font-size:12px;">Effacer le changement programmé</span>
       </div>
     </div>
-
+ 
     <div id="ponctuelWrap" style="display:none;border-top:1px solid var(--line);margin-top:14px;padding-top:12px;">
       <div class="helper-note" style="margin-top:0;">Une dépense qui vient de vous tomber dessus et qui ne durera qu'un temps (ex : assurance exceptionnelle de septembre à décembre, taxe imprévue). Elle sera répartie sur les mois choisis, puis disparaîtra du budget ensuite.</div>
       <div class="field-row" style="margin-top:8px;">
@@ -2483,7 +2665,7 @@ function openCategoryModal(c=null){
     ${isEdit?'<button class="btn btn-danger" id="catDeleteBtn">Supprimer</button>':''}
     <button class="btn btn-primary" id="catSaveBtn">Enregistrer</button>
   `);
-
+ 
   let type = c ? c.type : 'depense';
   document.querySelectorAll('#catTypeSeg button').forEach(b=>{
     b.onclick=()=>{ type=b.dataset.type; document.querySelectorAll('#catTypeSeg button').forEach(x=>x.classList.toggle('active',x===b)); };
@@ -2534,7 +2716,7 @@ function openCategoryModal(c=null){
     document.getElementById('catSchedFrom').value = '';
     document.getElementById('catSchedAmount').value = '';
   };
-
+ 
   // ---- Durée : Permanent vs Ponctuel (nouveau) ----
   const isPonctuel = !!(c && c.mode==='mensuel' && Number(c.annual||0)===0 && c.scheduledChange && c.scheduledChange.toKey);
   let duration = isPonctuel ? 'ponctuel' : 'permanent';
@@ -2553,7 +2735,7 @@ function openCategoryModal(c=null){
     b.onclick = ()=>{ duration = b.dataset.duration; setDurationUI(); };
   });
   setDurationUI();
-
+ 
   let ponctAmountMode = 'monthly';
   const ponctFromEl = document.getElementById('ponctFrom');
   const ponctToEl = document.getElementById('ponctTo');
@@ -2582,7 +2764,7 @@ function openCategoryModal(c=null){
   ponctAmountEl.addEventListener('input', updatePonctHelp);
   updatePonctHelp();
   updateHelp();
-
+ 
   document.getElementById('catSaveBtn').onclick = async ()=>{
     const name = document.getElementById('catName').value.trim();
     const groupSelVal = document.getElementById('catGroupSelect').value;
@@ -2591,7 +2773,7 @@ function openCategoryModal(c=null){
     const accountId = document.getElementById('catAccount').value || null;
     const icon = document.getElementById('catIcon').value.trim() || null;
     if(!name){ toast('Le nom est requis'); return; }
-
+ 
     let annual, mode, dueMonth, scheduledChange, startKey;
     if(duration==='ponctuel'){
       const from = ponctFromEl.value, to = ponctToEl.value;
@@ -2615,7 +2797,7 @@ function openCategoryModal(c=null){
       const startFrom = document.getElementById('catStartFrom').value;
       startKey = (mode==='mensuel' && startFrom) ? startFrom : null;
     }
-
+ 
     if(isEdit){
       Object.assign(c, {name, group, annual, mode, dueMonth, type, owner, accountId, icon, scheduledChange, startKey});
     } else {
@@ -2636,7 +2818,7 @@ function openCategoryModal(c=null){
     };
   }
 }
-
+ 
 /* ============================= COMPTES ============================= */
 function renderAccounts(){
   const el = document.getElementById('screen-accounts');
@@ -2645,7 +2827,7 @@ function renderAccounts(){
   const groups = {commun:[], moi:[], amelia:[]};
   accounts.forEach(a=>{ (groups[ownerOf(a)] = groups[ownerOf(a)]||[]).push(a); });
   const groupLabel = {commun:'Comptes communs', moi:'Comptes Scott', amelia:'Comptes d’Amélia'};
-
+ 
   el.innerHTML = `
     <div class="topbar">
       <div class="eyebrow">Patrimoine</div>
@@ -2661,7 +2843,7 @@ function renderAccounts(){
         <button class="btn btn-primary" style="flex:1" id="addAccBtn">+ Compte</button>
         <button class="btn btn-ghost" style="flex:1" id="virementBtnAcc">↔ Virement</button>
       </div>
-
+ 
       ${['commun','moi','amelia'].filter(o=>groups[o].length).map(o=>`
         <div class="group-header">${groupLabel[o]} · ${fmt(groups[o].reduce((s,a)=>s+soldeTheorique(a),0))}</div>
         <div class="card">
@@ -2683,7 +2865,7 @@ function renderAccounts(){
         </div>
       `).join('') || emptyRow()}
       <div class="helper-note">Astuce : quand vous consultez le vrai solde d'un compte en banque, ouvrez-le ici et « pointez » la nouvelle valeur — l'appli recalculera le théorique automatiquement ensuite à partir des mouvements que vous ajoutez. Un compte peut afficher un budget mensuel ou une réserve pour échéances si des catégories lui sont associées dans Budgets.</div>
-
+ 
       <div class="card" style="margin-top:6px;">
         <div class="card-title">Sauvegarde &amp; synchronisation</div>
         <p class="helper-note" style="margin-top:0;">Vos données sont synchronisées en temps réel entre vous deux, en dehors de Claude. Ce bouton te permet en plus de garder une copie de secours à tout moment.</p>
@@ -2704,7 +2886,7 @@ function renderAccounts(){
   document.getElementById('importDataBtn').onclick = ()=> document.getElementById('importDataFile').click();
   document.getElementById('importDataFile').onchange = (e)=> { if(e.target.files[0]) importAllData(e.target.files[0]); };
   document.getElementById('logoutLink').onclick = ()=> auth.signOut();
-
+ 
   el.querySelectorAll('.acc-row').forEach(row=>{
     row.onclick = ()=>{
       const a = STATE.config.accounts.find(x=>x.id===row.dataset.id);
@@ -2755,7 +2937,7 @@ function openAccountModal(a=null){
     };
   }
 }
-
+ 
 /* ============================= INIT ============================= */
 async function init(){
   await loadConfig();
@@ -2765,3 +2947,4 @@ async function init(){
 </script>
 </body>
 </html>
+ 
