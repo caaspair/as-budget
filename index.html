@@ -66,7 +66,7 @@
   }
   ::selection{background:var(--accent-soft);}
   a{color:inherit;}
- 
+
   /* Header */
   .topbar{
     position:sticky; top:0; z-index:20;
@@ -92,12 +92,12 @@
     font-weight:600; font-size:14.5px; flex:1; text-align:center;
     text-transform:capitalize;
   }
- 
+
   main{padding:16px 16px 8px;}
   .screen{display:none;}
   .screen.active{display:block; animation:fadein .18s ease;}
   @keyframes fadein{from{opacity:0; transform:translateY(4px)} to{opacity:1; transform:none}}
- 
+
   /* Cards */
   .card{
     background:var(--surface);
@@ -125,7 +125,7 @@
   .hero-split div{flex:1; background:rgba(255,255,255,.08); border-radius:var(--radius-sm); padding:10px 12px;}
   .hero-split .lbl{font-size:10.5px; color:#9FC1B4; text-transform:uppercase; letter-spacing:.06em;}
   .hero-split .val{font-size:16px; font-weight:600; margin-top:3px; font-family:'IBM Plex Mono',monospace;}
- 
+
   .stat-row{display:flex; gap:10px; margin-bottom:14px;}
   .stat-box{
     flex:1; background:var(--surface); border-radius:var(--radius); padding:14px;
@@ -135,7 +135,7 @@
   .stat-box .val{font-size:18px; font-weight:600; margin-top:5px;}
   .stat-box .val.good{color:var(--good);}
   .stat-box .val.bad{color:var(--bad);}
- 
+
   /* Gauge (signature element) */
   .gauge-item{padding:12px 0; border-bottom:1px solid var(--line);}
   .gauge-item:last-child{border-bottom:none;}
@@ -165,13 +165,13 @@
   .gauge-delta{font-size:12px; margin-top:6px; font-weight:600;}
   .gauge-delta.good{color:var(--good);}
   .gauge-delta.bad{color:var(--bad);}
- 
+
   .group-header{
     font-size:12px; font-weight:700; color:var(--ink-soft); text-transform:uppercase;
     letter-spacing:.06em; margin:22px 0 8px 4px;
   }
   .group-header:first-child{margin-top:0;}
- 
+
   /* Grille de cartes pour le suivi par catégorie */
   .gauges-grid{
     display:grid; grid-template-columns:repeat(auto-fill, minmax(210px,1fr)); gap:10px;
@@ -180,7 +180,7 @@
     background:var(--surface-soft); border:1px solid var(--line); border-radius:12px;
     padding:12px 14px; margin:0;
   }
- 
+
   /* Bilan du mois : colonnes Revenus / Dépenses */
   .bilan-grid{display:flex; gap:22px; flex-wrap:wrap;}
   .bilan-col{flex:1; min-width:230px;}
@@ -196,10 +196,10 @@
   }
   .mini-group-label:first-child{margin-top:0;}
   @media (max-width:600px){ .bilan-grid{flex-direction:column; gap:6px;} }
- 
+
   details > summary{ list-style:none; }
   details > summary::-webkit-details-marker{ display:none; }
- 
+
   /* Buttons */
   .btn{
     border:none; border-radius:12px; padding:12px 16px; font-family:'Inter'; font-weight:600;
@@ -216,7 +216,7 @@
     border:none; box-shadow:0 8px 20px rgba(47,111,94,.4); font-size:26px; cursor:pointer;
   }
   @media (max-width:520px){ .fab{right:18px;} }
- 
+
   /* Bottom nav */
   nav.tabbar{
     position:fixed; bottom:0; left:0; right:0; z-index:20;
@@ -231,7 +231,7 @@
   }
   nav.tabbar button.active{color:var(--accent);}
   nav.tabbar svg{width:21px; height:21px;}
- 
+
   /* Lists */
   .tx-row{display:flex; align-items:center; gap:12px; padding:11px 0; border-bottom:1px solid var(--line);}
   .tx-row:last-child{border-bottom:none;}
@@ -245,11 +245,11 @@
   .tx-row{position:relative;}
   .tx-actions{display:flex; gap:6px; margin-left:6px;}
   .icon-btn{background:none;border:none;cursor:pointer;color:var(--ink-faint); padding:4px; font-size:15px;}
- 
+
   .empty-state{text-align:center; padding:40px 20px; color:var(--ink-faint);}
   .empty-state .em-icon{font-size:34px; margin-bottom:8px;}
   .empty-state p{font-size:13.5px; line-height:1.5; margin:4px 0 0;}
- 
+
   input, select, textarea{
     width:100%; padding:11px 12px; border-radius:10px; border:1px solid var(--line);
     background:var(--surface-soft); font-family:'Inter'; font-size:14.5px; color:var(--ink);
@@ -262,7 +262,7 @@
   .seg{display:flex; background:var(--surface-soft); border:1px solid var(--line); border-radius:10px; padding:3px;}
   .seg button{flex:1; border:none; background:none; padding:8px; border-radius:8px; font-weight:600; font-size:13.5px; cursor:pointer; color:var(--ink-soft);}
   .seg button.active{background:var(--accent); color:#fff;}
- 
+
   /* Modal */
   .modal-backdrop{
     position:fixed; inset:0; background:rgba(20,26,32,.5); z-index:50;
@@ -282,7 +282,7 @@
   .modal-close{background:none;border:none;font-size:20px;color:var(--ink-faint); cursor:pointer; padding:4px;}
   .modal-foot{display:flex; gap:10px; margin-top:18px;}
   .modal-foot .btn{flex:1;}
- 
+
   .toast{
     position:fixed; bottom:100px; left:50%; transform:translateX(-50%) translateY(20px);
     background:var(--ink); color:#fff; padding:10px 18px; border-radius:30px; font-size:13.5px;
@@ -290,7 +290,7 @@
     white-space:nowrap;
   }
   .toast.show{opacity:1; transform:translateX(-50%) translateY(0);}
- 
+
   .helper-note{
     font-size:12px; color:var(--ink-faint); line-height:1.5; margin-top:8px;
   }
@@ -313,7 +313,7 @@
   .login-card p{color:var(--ink-faint); font-size:13.5px; margin:0 0 20px;}
   .login-error{color:var(--bad); font-size:13px; margin-top:8px; min-height:16px;}
   .logout-link{font-size:12.5px; color:var(--ink-faint); text-decoration:underline; cursor:pointer;}
- 
+
   /* ===== Lisibilité : barres, blocs repliables ===== */
   .gauge-track.slim{height:8px;}
   .stackbar{display:flex; height:12px; background:#EDEAE0; border-radius:20px; overflow:hidden;}
@@ -368,7 +368,7 @@
   .month-col .ml{font-size:10px; font-weight:600; color:var(--ink-soft); text-transform:capitalize;}
   .month-col.now .ml{color:var(--accent);}
   .month-col.now{background:var(--surface-soft); border-radius:8px; padding:4px 0;}
- 
+
   /* ===== Version bureau (grand écran) : menu latéral + mise en page large ===== */
   @media (min-width:900px){
     body{ display:flex; justify-content:center; padding:28px 20px; }
@@ -417,14 +417,14 @@
 </style>
 </head>
 <body>
- 
+
 <div id="app">
   <div id="loading" class="loading-screen">Chargement du budget…</div>
 </div>
- 
+
 <div class="toast" id="toast"></div>
 <div class="modal-backdrop" id="modalBackdrop"><div class="modal-sheet" id="modalSheet"></div></div>
- 
+
 <script>
 /* ============================= FIREBASE ============================= */
 const firebaseConfig = {
@@ -440,7 +440,7 @@ firebase.initializeApp(firebaseConfig);
 const auth = firebase.auth();
 const db = firebase.firestore();
 let appStarted = false;
- 
+
 function renderLogin(errorMsg){
   document.getElementById('app').innerHTML = `
     <div class="login-screen">
@@ -468,7 +468,7 @@ function renderLogin(errorMsg){
   document.getElementById('loginBtn').onclick = doLogin;
   document.getElementById('loginPass').addEventListener('keydown', e=>{ if(e.key==='Enter') doLogin(); });
 }
- 
+
 auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL).finally(()=>{
   auth.onAuthStateChanged(user=>{
     if(user){
@@ -491,7 +491,7 @@ const dayOfYear = d => { const start = new Date(d.getFullYear(),0,1); return Mat
 const daysInYear = y => isLeap(y)?366:365;
 const lastDayOfMonth = (y,m) => new Date(y, m, 0).getDate(); // m is 1-indexed month
 const clamp = (v,a,b) => Math.max(a,Math.min(b,v));
- 
+
 function toast(msg){
   const t = document.getElementById('toast');
   t.textContent = msg;
@@ -499,7 +499,7 @@ function toast(msg){
   clearTimeout(t._h);
   t._h = setTimeout(()=>t.classList.remove('show'), 2200);
 }
- 
+
 /* ============================= ETAT ============================= */
 let STATE = {
   config: null,        // {accounts:[], categories:[]}
@@ -511,7 +511,7 @@ let STATE = {
   recapScope: 'commun', // 'commun' or 'tous', for the récap screen
   recapYear: new Date().getFullYear(),
 };
- 
+
 function defaultConfig(){
   const today = todayISO();
   const acc = (name, owner='commun') => ({id:uid(), name, balance:0, balanceDate:today, owner});
@@ -536,24 +536,24 @@ function defaultConfig(){
       dep('Entretien / réparations','Logement',600,'mensuel'),
       dep('Femme de ménage','Logement',1920,'mensuel'),
       dep('Travaux / rénovation','Logement',0,'mensuel'),
- 
+
       dep('Assurance auto','Transport',550,'echeance',1),
       dep('Carburant','Transport',1200,'mensuel'),
       dep('Entretien véhicule','Transport',300,'mensuel'),
- 
+
       dep('Courses','Alimentation',4680,'mensuel'),
       dep('Autre alimentation','Alimentation',350,'mensuel'),
- 
+
       dep('Frais médicaux','Animaux',240,'mensuel'),
       dep('Autres frais animaux','Animaux',60,'mensuel'),
- 
+
       dep('Frais bancaires','Banque',163,'mensuel'),
- 
+
       dep('Taxe foncière','Impôts',1400,'echeance',11),
- 
+
       dep('Cadeaux','Autres',600,'mensuel'),
       dep('Médecin','Autres',100,'mensuel'),
- 
+
       dep('Sorties','Loisirs',1200,'mensuel'),
       dep('Habillement','Loisirs',480,'mensuel'),
       dep('Football','Loisirs',240,'mensuel'),
@@ -565,23 +565,23 @@ function defaultConfig(){
       dep('Spotify','Loisirs',180,'mensuel'),
       dep('Amazon Prime','Loisirs',60,'echeance',3),
       dep('IPTV','Loisirs',90,'echeance',1),
- 
+
       rev('Salaire Scott',27132,'moi'),
       rev('Salaire Amélia',5000,'amelia'),
       rev('Primes / autres revenus',0,'commun'),
     ]
   };
 }
- 
+
 const UNCAT_DEP = {id:'_uncat_dep', type:'depense', name:'Non catégorisé', group:'Autres', annual:0, mode:'mensuel', dueMonth:null, owner:'commun'};
 const UNCAT_REV = {id:'_uncat_rev', type:'revenu', name:'Non catégorisé', group:'Revenus', annual:0, mode:'mensuel', dueMonth:null, owner:'commun'};
 const OWNER_LABEL = {commun:'Commun', moi:'Scott', amelia:'Amélia'};
 function ownerOf(o){ return (o && o.owner) || 'commun'; }
- 
+
 /* ============================= STOCKAGE (Firestore, temps réel) ============================= */
 const yearListeners = {};
 let configListenerAttached = false;
- 
+
 function loadConfig(){
   return new Promise((resolve)=>{
     db.collection('budget').doc('config').onSnapshot(snap=>{
@@ -602,7 +602,7 @@ async function saveConfig(){
   try{ await db.collection('budget').doc('config').set(STATE.config); return true; }
   catch(e){ console.error(e); toast('Erreur de sauvegarde'); return false; }
 }
- 
+
 function loadYear(year){
   if(yearListeners[year]) return Promise.resolve(STATE.txByYear[year]||[]);
   return new Promise((resolve)=>{
@@ -619,7 +619,7 @@ async function saveYear(year){
   try{ await db.collection('budget').doc('tx_'+year).set({list: STATE.txByYear[year]||[]}); return true; }
   catch(e){ console.error(e); toast('Erreur de sauvegarde'); return false; }
 }
- 
+
 async function exportAllData(){
   const data = {exportedAt: new Date().toISOString(), config: STATE.config, transactions: {}};
   try{
@@ -653,7 +653,7 @@ async function importAllData(file){
     toast('Données importées');
   }catch(e){ console.error(e); toast('Erreur pendant l\'import'); }
 }
- 
+
 function allCategories(){ return [...STATE.config.categories, UNCAT_DEP, UNCAT_REV]; }
 function catById(id){ return allCategories().find(c=>c.id===id); }
 function accById(id){ return STATE.config.accounts.find(a=>a.id===id); }
@@ -668,7 +668,7 @@ function defaultSourceAccountForCategory(catId){
   const scopeAccs = STATE.config.accounts.filter(a=>ownerOf(a)===ownerOf(cat));
   return (scopeAccs[0] || STATE.config.accounts[0] || {}).id || null;
 }
- 
+
 /* ============================= CALCULS BUDGET ============================= */
 // Icônes & couleurs (aspect visuel)
 const GROUP_COLOR_MAP = {
@@ -696,14 +696,14 @@ function categoryIcon(cat){
 function iconChip(cat){
   return `<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:7px;background:${groupColor(cat.group||'Autres')}22;font-size:13px;margin-right:2px;">${categoryIcon(cat)}</span>`;
 }
- 
+
 // Report d'une échéance d'une année sur l'autre (garder en épargne / reporter)
 function effectiveAnnual(cat, year){
   const prev = cat.yearlyRollover && cat.yearlyRollover[year-1];
   const bump = (prev && prev.choice==='report') ? Number(prev.amount) : 0;
   return Number(cat.annual||0) + bump;
 }
- 
+
 // Montant mensuel de base pour une catégorie mensuelle, en tenant compte d'un changement programmé
 function baseMonthlyAmount(cat, year, month){
   const key = monthKey(year, month);
@@ -722,7 +722,7 @@ function isScheduledChangeActive(cat, key){
   if(sc.toKey && key > sc.toKey) return false;
   return true;
 }
- 
+
 // Cible cumulée théorique à une date donnée, pour une catégorie
 function cibleCumulee(cat, date){
   const y = date.getFullYear();
@@ -1011,7 +1011,7 @@ function wireAccountMonthlyCardEvents(year, month){
     el.onclick = ()=> renderAccountBreakdownModal(el.dataset.accId, year, month);
   });
 }
- 
+
 /* ============================= RENDU : SHELL ============================= */
 function iconFor(name){
   const icons = {
@@ -1023,7 +1023,7 @@ function iconFor(name){
   };
   return `<svg viewBox="0 0 24 24">${icons[name]}</svg>`;
 }
- 
+
 function renderShell(){
   document.getElementById('app').innerHTML = `
     <div class="screen active" id="screen-dashboard"></div>
@@ -1044,7 +1044,7 @@ function renderShell(){
   });
   renderAll();
 }
- 
+
 function switchTab(tab){
   STATE.activeScreen = tab;
   document.querySelectorAll('nav.tabbar button').forEach(b=> b.classList.toggle('active', b.dataset.tab===tab));
@@ -1052,11 +1052,11 @@ function switchTab(tab){
   document.getElementById('screen-'+tab).classList.add('active');
   renderAll();
 }
- 
+
 async function ensureYearLoaded(year){
   if(!STATE.txByYear[year]) await loadYear(year);
 }
- 
+
 function renderAll(){
   if(STATE.activeScreen==='dashboard') renderDashboard();
   if(STATE.activeScreen==='tx') renderTx();
@@ -1064,7 +1064,7 @@ function renderAll(){
   if(STATE.activeScreen==='budget') renderBudget();
   if(STATE.activeScreen==='accounts') renderAccounts();
 }
- 
+
 /* ============================= MODAL HELPERS ============================= */
 function openModal(title, bodyHTML, footHTML=''){
   document.getElementById('modalSheet').innerHTML = `
@@ -1082,7 +1082,7 @@ function closeModal(){
 document.getElementById('modalBackdrop').addEventListener('click', e=>{
   if(e.target.id==='modalBackdrop') closeModal();
 });
- 
+
 /* ============================= DASHBOARD ============================= */
 function renderAccountOverviewRows(){
   const accounts = STATE.config.accounts;
@@ -1158,7 +1158,7 @@ function renderTrendChart(){
   }).join('');
   return `<div style="display:flex;gap:6px;align-items:flex-end;">${bars}</div>`;
 }
- 
+
 /* ============================= HELPERS DE LISIBILITÉ ============================= */
 function miniBar(pct, targetPct, color, cls){
   return `<div class="gauge-track slim"><div class="gauge-fill ${cls||''}" style="width:${clamp(pct,0,100)}%;${cls?'':'background:'+color+';'}"></div>${targetPct!=null?`<div class="gauge-target" style="left:${clamp(targetPct,0,100)}%;height:14px;top:-3px;"></div>`:''}</div>`;
@@ -1168,7 +1168,7 @@ function stackBar(parts, max){
   return `<div class="stackbar">${parts.filter(p=>p.v>0.5).map(p=>`<span style="width:${clamp(p.v/m*100,0,100)}%;background:${p.color};" title="${p.label||''}"></span>`).join('')}</div>`;
 }
 function spendClass(real, cible){ return real <= cible*1.03 ? '' : (real <= cible*1.2 ? 'warn' : 'bad'); }
- 
+
 function renderCategorySummaryCard(depCats, year, focusDate, todayISOv){
   if(!depCats.length){
     return `<div class="card wide"><div class="card-title">Dépenses par catégorie</div><div class="empty-state"><div class="em-icon">🗂️</div><p>Ajoutez des catégories dans l’onglet Budgets.</p></div></div>`;
@@ -1189,7 +1189,7 @@ function renderCategorySummaryCard(depCats, year, focusDate, todayISOv){
   }).sort((a,b)=>b.annual-a.annual);
   const tot = rows.reduce((t,r)=>({annual:t.annual+r.annual, cible:t.cible+r.cible, depense:t.depense+r.depense}), {annual:0,cible:0,depense:0});
   const pctOf = (v,a)=> a>0 ? v/a*100 : (v>0?100:0);
- 
+
   const groupsHTML = rows.map(r=>`
     <details class="fold grp">
       <summary>
@@ -1210,7 +1210,7 @@ function renderCategorySummaryCard(depCats, year, focusDate, todayISOv){
           </div>`).join('')}
       </div>
     </details>`).join('');
- 
+
   return `
     <div class="card wide">
       <div class="card-head">
@@ -1225,7 +1225,7 @@ function renderCategorySummaryCard(depCats, year, focusDate, todayISOv){
       <div style="margin-top:8px;">${groupsHTML}</div>
     </div>`;
 }
- 
+
 function renderMonthlyBilanCard(year, month){
   const cats = STATE.config.categories.filter(c=>c.mode==='mensuel');
   if(!cats.length) return `<div class="card"><div class="card-title">Bilan de ${MONTHS[month-1]}</div><div class="empty-state" style="padding:20px;"><p>Aucune catégorie mensuelle.</p></div></div>`;
@@ -1253,7 +1253,7 @@ function renderMonthlyBilanCard(year, month){
       </details>
     </div>`;
 }
- 
+
 function renderDashboard(){
   const el = document.getElementById('screen-dashboard');
   const year = STATE.currentYear;
@@ -1261,13 +1261,13 @@ function renderDashboard(){
   const focusDate = (year===new Date().getFullYear() && month===new Date().getMonth()+1)
       ? new Date() : new Date(year, month-1, Math.min(lastDayOfMonth(year,month), new Date().getDate()));
   const todayISOv = todayISO();
- 
+
   const accounts = STATE.config.accounts;
   const totalSolde = accounts.reduce((s,a)=>s+soldeTheorique(a),0);
- 
+
   const depCats = STATE.config.categories.filter(c=>c.type==='depense');
   const revCats = STATE.config.categories.filter(c=>c.type==='revenu');
- 
+
   // enveloppes réservées : catégories à échéance, montant qui devrait être mis de côté et pas encore dépensé
   let totalReserve = 0;
   depCats.filter(c=>c.mode==='echeance').forEach(c=>{
@@ -1276,17 +1276,17 @@ function renderDashboard(){
     totalReserve += Math.max(0, cible - depense);
   });
   const disponible = totalSolde - totalReserve;
- 
+
   const revenusYTD = revCats.reduce((s,c)=>s+sommeCategorie(year,c.id,'revenu',todayISOv),0);
   const depensesYTD = depCats.reduce((s,c)=>s+sommeCategorie(year,c.id,'depense',todayISOv),0);
- 
+
   const catSummaryHTML = renderCategorySummaryCard(depCats, year, focusDate, todayISOv);
   const forecastHTML = renderYearEndForecast(year, month);
   const bilanHTML = renderMonthlyBilanCard(year, month);
   const heroMax = Math.max(revenusYTD, depensesYTD, 1);
   const echeanceReconcileHTML = renderEcheanceReconciliationCard(year);
   const pendingTransfersHTML = renderPendingTransfersCard();
- 
+
   el.innerHTML = `
     <div class="topbar">
       <div class="eyebrow">Vue d'ensemble</div>
@@ -1312,24 +1312,24 @@ function renderDashboard(){
         </div>
         <div class="hero-foot">${coachMessage(revenusYTD, depensesYTD)}</div>
       </div>
- 
+
       ${echeanceReconcileHTML}
       ${pendingTransfersHTML}
- 
+
       ${renderAccountMonthlyCard(year, month)}
- 
+
       ${catSummaryHTML}
- 
+
       ${forecastHTML}
       ${bilanHTML}
- 
+
       <div class="card wide">
         <div class="card-title">Dépenses — 6 derniers mois</div>
         ${renderTrendChart()}
       </div>
     </main>
   `;
- 
+
   document.getElementById('yearPrev').onclick = async ()=>{ STATE.currentYear--; await ensureYearLoaded(STATE.currentYear); renderDashboard(); };
   document.getElementById('yearNext').onclick = async ()=>{ STATE.currentYear++; await ensureYearLoaded(STATE.currentYear); renderDashboard(); };
   document.getElementById('monthPrev').onclick = ()=>{ STATE.currentMonth = STATE.currentMonth<=1?12:STATE.currentMonth-1; renderDashboard(); };
@@ -1339,7 +1339,7 @@ function renderDashboard(){
   wireAccountMonthlyCardEvents(year, month);
   wireGaugeItemEvents(year, month);
 }
- 
+
 // Ce qu'il reste à recevoir/dépenser sur les mois restants de l'année pour une catégorie mensuelle
 // (le mois en cours ne compte que pour la part pas encore réalisée, les mois suivants comptent en entier).
 function forecastRemainingMensuel(cat, year, month){
@@ -1371,13 +1371,13 @@ function renderYearEndForecast(year, month){
   const revEcheance = allRev.filter(c=>c.mode==='echeance');
   const depMensuel = allDep.filter(c=>c.mode==='mensuel');
   const depEcheance = allDep.filter(c=>c.mode==='echeance');
- 
+
   const revRealized = allRev.reduce((s,c)=> s + sommeCategorie(year, c.id, 'revenu', todayISO()), 0);
   const depRealized = allDep.reduce((s,c)=> s + sommeCategorie(year, c.id, 'depense', todayISO()), 0);
- 
+
   const revRemainingMensuel = revMensuel.reduce((s,c)=> s + forecastRemainingMensuel(c, year, month), 0);
   const depRemainingMensuel = depMensuel.reduce((s,c)=> s + forecastRemainingMensuel(c, year, month), 0);
- 
+
   const orderByUpcoming = c => (c.dueMonth < month ? c.dueMonth+12 : c.dueMonth);
   const revEcheanceRemaining = revEcheance
     .filter(c=> effectiveAnnual(c,year) - sommeCategorie(year,c.id,'revenu',todayISO()) > 0.5)
@@ -1387,14 +1387,14 @@ function renderYearEndForecast(year, month){
     .sort((a,b)=> orderByUpcoming(a)-orderByUpcoming(b));
   const revEcheanceTotal = revEcheanceRemaining.reduce((s,c)=> s+Math.max(0, effectiveAnnual(c,year)-sommeCategorie(year,c.id,'revenu',todayISO())), 0);
   const depEcheanceTotal = depEcheanceRemaining.reduce((s,c)=> s+Math.max(0, effectiveAnnual(c,year)-sommeCategorie(year,c.id,'depense',todayISO())), 0);
- 
+
   const revForecast = revRealized + revRemainingMensuel + revEcheanceTotal;
   const depForecast = depRealized + depRemainingMensuel + depEcheanceTotal;
   const soldeForecast = revForecast - depForecast;
- 
+
   const rows = revEcheanceRemaining.map(c=>echeanceForecastRow(c,'revenu',year)).join('')
     + depEcheanceRemaining.map(c=>echeanceForecastRow(c,'depense',year)).join('');
- 
+
   const revRest = revRemainingMensuel + revEcheanceTotal;
   const depRest = depRemainingMensuel + depEcheanceTotal;
   const mx = Math.max(revForecast, depForecast, 1);
@@ -1480,7 +1480,7 @@ function groupAndRenderGauges(depCats, year, focusDate, todayISOv){
   });
   return html || '<div class="empty-state"><div class="em-icon">🗂️</div><p>Ajoutez des catégories dans l’onglet Budgets.</p></div>';
 }
- 
+
 function renderMonthlyBilanRows(year, month){
   const cats = STATE.config.categories.filter(c=>c.mode==='mensuel');
   if(!cats.length) return `<div class="empty-state" style="padding:20px;"><p>Aucune catégorie mensuelle.</p></div>`;
@@ -1489,7 +1489,7 @@ function renderMonthlyBilanRows(year, month){
   const revGroups = {moi:[], amelia:[], commun:[]};
   revCats.forEach(c=> (revGroups[ownerOf(c)] = revGroups[ownerOf(c)]||[]).push(c));
   const revGroupLabel = {moi:'Scott', amelia:'Amélia', commun:'Communs'};
- 
+
   const revHTML = ['moi','amelia','commun'].filter(o=>revGroups[o].length).map(o=>
     `<div class="mini-group-label">${revGroupLabel[o]}</div>`
     + revGroups[o].map(c=>bilanRevenuRow(c,year,month)).join('')
@@ -1497,7 +1497,7 @@ function renderMonthlyBilanRows(year, month){
   const depHTML = depCats.length
     ? depCats.map(c=>bilanDepenseRow(c,year,month)).join('')
     : `<div class="empty-state" style="padding:14px 4px;"><p>Aucune dépense mensuelle.</p></div>`;
- 
+
   return `
     <div class="bilan-grid">
       <div class="bilan-col">
@@ -1560,7 +1560,7 @@ function bilanDepenseRow(c, year, month){
     <span class="link override-edit" data-cat="${c.id}" style="font-size:12px;">✎ Ajuster le prévu de ${MONTHS[month-1]}</span>
   </div>`;
 }
- 
+
 function echeancesAReconcilier(year){
   const today = new Date();
   if(year !== today.getFullYear()) return [];
@@ -1608,7 +1608,7 @@ function renderEcheanceReconciliationCard(year){
     <div class="helper-note">Ces échéances sont passées cette année — dis-nous quoi faire de l'écart avant de passer à autre chose.</div>
   `;
 }
- 
+
 /* ---- Virements à faire (suite à une décision "Épargne") ---- */
 function pendingTransfers(){
   const list = [];
@@ -1752,7 +1752,7 @@ function wireMonthlyBilanEvents(year, month){
     };
   });
 }
- 
+
 function openOverrideModal(cat, year, month){
   const key = monthKey(year, month);
   const current = (cat.overrides && cat.overrides[key]!=null) ? cat.overrides[key] : '';
@@ -1774,17 +1774,17 @@ function openOverrideModal(cat, year, month){
     renderDashboard();
   };
 }
- 
+
 /* ============================= MOUVEMENTS (TRANSACTIONS) ============================= */
 function renderTx(){
   const el = document.getElementById('screen-tx');
   const year = STATE.currentYear;
   const list = (STATE.txByYear[year]||[]).slice().sort((a,b)=> b.date.localeCompare(a.date));
   const filtered = STATE.txFilterMonth==='all' ? list : list.filter(t=> new Date(t.date).getMonth()+1 === Number(STATE.txFilterMonth));
- 
+
   const monthOptions = ['<option value="all">Toute l’année</option>']
     .concat(MONTHS.map((m,i)=>`<option value="${i+1}" ${STATE.txFilterMonth==String(i+1)?'selected':''}>${m.charAt(0).toUpperCase()+m.slice(1)}</option>`)).join('');
- 
+
   el.innerHTML = `
     <div class="topbar">
       <div class="eyebrow">Journal</div>
@@ -1841,7 +1841,7 @@ function renderTx(){
     </main>
     <input type="file" id="csvFileInput" accept=".csv" style="display:none">
   `;
- 
+
   document.getElementById('yearPrevTx').onclick = async ()=>{ STATE.currentYear--; await ensureYearLoaded(STATE.currentYear); renderTx(); };
   document.getElementById('yearNextTx').onclick = async ()=>{ STATE.currentYear++; await ensureYearLoaded(STATE.currentYear); renderTx(); };
   document.getElementById('monthFilter').onchange = (e)=>{ STATE.txFilterMonth = e.target.value; renderTx(); };
@@ -1849,7 +1849,7 @@ function renderTx(){
   document.getElementById('importCsvBtn').onclick = ()=> document.getElementById('csvFileInput').click();
   document.getElementById('virementBtn').onclick = ()=> openVirementModal();
   document.getElementById('csvFileInput').onchange = handleCsvFile;
- 
+
   el.querySelectorAll('.edit-tx').forEach(b=> b.onclick = (e)=>{
     const id = e.target.closest('.tx-row').dataset.id;
     const t = (STATE.txByYear[year]||[]).find(x=>x.id===id);
@@ -1863,7 +1863,7 @@ function renderTx(){
     renderTx();
   });
 }
- 
+
 function categoryOptions(type, selectedId){
   const cats = STATE.config.categories.filter(c=>c.type===type);
   const groups = {};
@@ -1879,7 +1879,7 @@ function categoryOptions(type, selectedId){
 function accountOptions(selectedId){
   return STATE.config.accounts.map(a=>`<option value="${a.id}" ${a.id===selectedId?'selected':''}>${a.name}</option>`).join('');
 }
- 
+
 function openTxModal(tx=null){
   const isEdit = !!tx;
   const type = tx ? tx.type : 'depense';
@@ -1902,7 +1902,7 @@ function openTxModal(tx=null){
     ${isEdit ? '<button class="btn btn-danger" id="txDeleteBtn">Supprimer</button>' : ''}
     <button class="btn btn-primary" id="txSaveBtn">Enregistrer</button>
   `);
- 
+
   let currentType = type;
   document.querySelectorAll('#typeSeg button').forEach(b=>{
     b.onclick = ()=>{
@@ -1911,7 +1911,7 @@ function openTxModal(tx=null){
       document.getElementById('txCategory').innerHTML = categoryOptions(currentType, null);
     };
   });
- 
+
   document.getElementById('txSaveBtn').onclick = async ()=>{
     const amount = parseFloat(document.getElementById('txAmount').value);
     const date = document.getElementById('txDate').value;
@@ -1951,7 +1951,7 @@ function openTxModal(tx=null){
     };
   }
 }
- 
+
 /* ---- Virement entre comptes ---- */
 function openVirementModal(){
   const accs = STATE.config.accounts;
@@ -1968,7 +1968,7 @@ function openVirementModal(){
     <label>Note (optionnel)</label>
     <input type="text" id="virNote" placeholder="ex : épargne voyage Italie">
   `, `<button class="btn btn-primary" id="virSaveBtn">Enregistrer le virement</button>`);
- 
+
   document.getElementById('virSaveBtn').onclick = async ()=>{
     const amount = parseFloat(document.getElementById('virAmount').value);
     const date = document.getElementById('virDate').value;
@@ -1989,7 +1989,7 @@ function openVirementModal(){
     renderAll();
   };
 }
- 
+
 /* ---- Import CSV ---- */
 function parseFRDate(v){
   if(!v) return null;
@@ -2013,7 +2013,7 @@ function guessCategory(label, type){
   const found = cats.find(c => low.includes(c.name.toLowerCase().split(' ')[0].replace(/[^a-zàâäéèêëïîôöùûüç]/gi,'')));
   return found ? found.id : (type==='revenu'?UNCAT_REV.id:UNCAT_DEP.id);
 }
- 
+
 let csvRows = [];
 function handleCsvFile(e){
   const file = e.target.files[0];
@@ -2033,7 +2033,7 @@ function openCsvMappingModal(headers, rows){
   const dateCol = guess(['date']);
   const amountCol = guess(['montant','amount','somme']);
   const labelCol = guess(['libell','label','description','intitul']);
- 
+
   openModal('Importer un relevé', `
     <p class="helper-note" style="margin-bottom:10px">Indiquez quelles colonnes correspondent à quoi, puis vérifiez la catégorie de chaque ligne.</p>
     <label>Colonne date</label>
@@ -2046,7 +2046,7 @@ function openCsvMappingModal(headers, rows){
     <select id="mapAccount">${accountOptions(STATE.config.accounts[0]?.id)}</select>
     <div class="helper-note">Astuce : dans la plupart des exports bancaires, les montants négatifs sont des dépenses et les positifs des revenus — c'est détecté automatiquement.</div>
   `, `<button class="btn btn-primary" id="csvNextBtn">Continuer →</button>`);
- 
+
   document.getElementById('csvNextBtn').onclick = ()=>{
     const dc = document.getElementById('mapDate').value;
     const ac = document.getElementById('mapAmount').value;
@@ -2085,7 +2085,7 @@ function openCsvPreviewModal(){
     </table>
     </div>
   `, `<button class="btn btn-primary" id="csvImportBtn">Importer ces ${csvRows.length} lignes</button>`);
- 
+
   document.querySelectorAll('#csvPrevBody tr').forEach(tr=>{
     tr.querySelector('.csvTypeSel').onchange = (e)=>{
       const i = tr.dataset.i;
@@ -2094,7 +2094,7 @@ function openCsvPreviewModal(){
     };
     tr.querySelector('.csvCatSel').onchange = (e)=>{ csvRows[tr.dataset.i].categoryId = e.target.value; };
   });
- 
+
   document.getElementById('csvImportBtn').onclick = async ()=>{
     const byYear = {};
     csvRows.forEach(r=>{
@@ -2112,7 +2112,7 @@ function openCsvPreviewModal(){
     renderTx();
   };
 }
- 
+
 /* ============================= RÉCAP ============================= */
 function totalsByOwner(year){
   const list = STATE.txByYear[year]||[];
@@ -2200,7 +2200,7 @@ function renderRecap(){
   const totDep = rows.reduce((s,r)=>s+r.dep,0);
   const owners = totalsByOwner(year);
   const currentMonthIdx = (year===new Date().getFullYear()) ? new Date().getMonth()+1 : null;
- 
+
   const focusDate = focusDateForYear(year);
   const inScopeCat = c => scope==='tous' || categoryScopeOwner(c)===scope;
   const depCatsScope = STATE.config.categories.filter(c=>c.type==='depense' && inScopeCat(c));
@@ -2213,9 +2213,9 @@ function renderRecap(){
   const revEcart = totRev - revCibleADate;
   const breakdown = categoryBreakdown(year, scope);
   const scopeLabel = {commun:'compte commun', moi:'comptes Scott', amelia:'comptes Amélia', tous:'tout le foyer'};
- 
+
   // --- Réel vs prévu par personne (perso + part du commun), selon le propriétaire de la catégorie ---
-  const splitScott = (STATE.config.splitScott!=null ? Number(STATE.config.splitScott) : 60);
+  const splitScott = incomeSplitScott(STATE.currentYear);
   const splitShare = {moi: splitScott/100, amelia: 1 - splitScott/100};
   const sumReal = (list, type)=> list.reduce((t,c)=>t+sommeCategorie(year,c.id,type,todayISO()),0);
   const catsOf = (type,o)=> STATE.config.categories.filter(c=>c.type===type && ownerOf(c)===o);
@@ -2232,7 +2232,7 @@ function renderRecap(){
             ecoPrev: revPrev-comPrev-persoPrev, ecoReal: revReal-comReal-persoReal};
   });
   const pairRow = (label, real, prev, cls)=>`<div class="tx-row"><div class="tx-mid"><div class="tx-cat">${label}</div><div class="tx-meta">prévu ${fmt0(prev)}</div></div><div class="tx-amt ${cls||''}">${fmt0(real)}</div></div>`;
- 
+
   el.innerHTML = `
     <div class="topbar">
       <div class="eyebrow">Historique</div>
@@ -2261,7 +2261,7 @@ function renderRecap(){
         </div>
         <div class="legend"><span><i style="background:var(--good)"></i>Reçu</span><span><i style="background:var(--gold)"></i>Dépensé</span></div>
       </div>
- 
+
       <div class="two-up">
         ${personRecap.map(p=>{
           const mx = Math.max(p.revReal, p.depReal, 1);
@@ -2285,14 +2285,14 @@ function renderRecap(){
             </div>
           </div>`; }).join('')}
       </div>
- 
+
       <div class="seg" style="margin-bottom:14px;">
         <button type="button" data-scope="commun" class="${scope==='commun'?'active':''}" style="padding:8px 4px;">Commun</button>
         <button type="button" data-scope="moi" class="${scope==='moi'?'active':''}" style="padding:8px 4px;">Scott</button>
         <button type="button" data-scope="amelia" class="${scope==='amelia'?'active':''}" style="padding:8px 4px;">Amélia</button>
         <button type="button" data-scope="tous" class="${scope==='tous'?'active':''}" style="padding:8px 4px;">Tout</button>
       </div>
- 
+
       <div class="card">
         <div class="card-title">Prévision annuelle ${year} · ${scopeLabel[scope]}</div>
         <div class="gauge-item">
@@ -2312,12 +2312,12 @@ function renderRecap(){
           <div class="gauge-delta ${depEcart>=0?'good':'bad'}">${depEcart>=0?'En avance de '+fmt0(depEcart):'Dépassement de '+fmt0(-depEcart)} vs cible à ce jour</div>
         </div>
       </div>
- 
+
       <div class="card">
         <div class="card-title">Répartition des dépenses ${year} par poste</div>
         ${renderDonut(breakdown)}
       </div>
- 
+
       <div class="card">
         <div class="card-head"><div class="card-title">Mois par mois — ${scopeLabel[scope]}</div></div>
         ${(()=>{ const mx = Math.max(...rows.flatMap(r=>[r.rev, r.dep]), 1);
@@ -2349,14 +2349,14 @@ function renderRecap(){
       <details class="fold plain"><summary>À propos du filtre Commun / Scott / Amélia</summary><div class="helper-note">Le filtre se base sur le compte utilisé pour chaque mouvement (réglable sur chaque compte dans l'onglet Comptes), pas sur la catégorie. « Commun » ne montre que ce qui passe par vos comptes communs.</div></details>
     </main>
   `;
- 
+
   document.getElementById('recapYearPrev').onclick = async ()=>{ STATE.recapYear--; await ensureYearLoaded(STATE.recapYear); renderRecap(); };
   document.getElementById('recapYearNext').onclick = async ()=>{ STATE.recapYear++; await ensureYearLoaded(STATE.recapYear); renderRecap(); };
   el.querySelectorAll('.seg button').forEach(b=>{
     b.onclick = ()=>{ STATE.recapScope = b.dataset.scope; renderRecap(); };
   });
 }
- 
+
 /* ============================= BUDGETS ============================= */
 function renderBudget(){
   const el = document.getElementById('screen-budget');
@@ -2364,16 +2364,16 @@ function renderBudget(){
   const rev = STATE.config.categories.filter(c=>c.type==='revenu');
   const totalDep = groupPlannedTotal(dep);
   const totalRev = groupPlannedTotal(rev);
- 
+
   const depByOwner = {commun:[], moi:[], amelia:[]};
   dep.forEach(c=> (depByOwner[ownerOf(c)] = depByOwner[ownerOf(c)]||[]).push(c));
   const depOwnerLabel = {commun:'Dépenses communes', moi:'Dépenses de Scott', amelia:'Dépenses d’Amélia'};
   const revGroups = {moi:[], amelia:[], commun:[]};
   rev.forEach(c=> (revGroups[ownerOf(c)] = revGroups[ownerOf(c)]||[]).push(c));
   const revGroupLabel = {moi:'Revenus Scott', amelia:'Revenus d’Amélia', commun:'Revenus communs'};
- 
+
   // --- Récap par personne : perso + part des dépenses communes ---
-  const splitScott = (STATE.config.splitScott!=null ? Number(STATE.config.splitScott) : 60);
+  const splitScott = incomeSplitScott(STATE.currentYear);
   const splitShare = {moi: splitScott/100, amelia: 1 - splitScott/100};
   const depCommun = groupPlannedTotal(depByOwner.commun||[]);
   const revCommun = groupPlannedTotal(revGroups.commun||[]);
@@ -2386,19 +2386,21 @@ function renderBudget(){
     const depTotal = perso + partCommun;
     return {o, perso, partCommun, revenus, depTotal, eco: revenus-depTotal, pct: Math.round(splitShare[o]*100)};
   });
- 
+
+  const effortBase = personSummary[0].revenus + personSummary[1].revenus;
+  const effortPct = effortBase>0 ? Math.round(depCommun/effortBase*100) : 0;
   const year = new Date().getFullYear();
   const depScott = personSummary[0], depAmelia = personSummary[1];
   const depPersoScott = depScott.perso, depPersoAmelia = depAmelia.perso;
   const planMax = Math.max(totalRev, totalDep, 1);
   const COL = {commun:'var(--accent)', moi:'#3E5C76', amelia:'var(--gold)', eco:'#BFE0CB'};
- 
+
   const personCard = p => {
     const mx = Math.max(p.revenus, p.depTotal, 1);
     return `
       <div class="card">
         <div class="card-head">
-          <div class="card-title">${p.o==='moi'?'Scott':'Amélia'} · ${p.pct}% du commun</div>
+          <div class="card-title">${p.o==='moi'?'Scott':'Amélia'} · ${p.pct}% du commun · effort ${p.revenus>0?Math.round(p.partCommun/p.revenus*100):0}%</div>
         </div>
         <div class="big-num ${p.eco>=0?'good':'bad'}">${fmtSigned0(p.eco)}</div>
         <div class="sub-note">d'économies visées sur ${fmt0(p.revenus)} de revenus</div>
@@ -2416,7 +2418,7 @@ function renderBudget(){
         </div>
       </div>`;
   };
- 
+
   // un groupe de catégories = un bloc repliable avec sa part dans le total de la section
   const foldGroup = (label, list, sectionTotal, color) => {
     const tot = groupPlannedTotal(list);
@@ -2434,13 +2436,13 @@ function renderBudget(){
       </details>`;
   };
   const groupBy = list => { const g={}; list.forEach(c=>(g[c.group]=g[c.group]||[]).push(c)); return g; };
- 
+
   const revSections = ['moi','amelia','commun'].filter(o=>revGroups[o].length).map(o=>`
     <div class="card">
       <div class="card-head"><div class="card-title">${revGroupLabel[o]}</div><div class="card-hint">${fmt0(groupPlannedTotal(revGroups[o]))} / an</div></div>
       ${revGroups[o].map(c=>budgetRow(c)).join('')}
     </div>`).join('') || `<div class="card">${emptyRow()}</div>`;
- 
+
   const depSections = ['commun','moi','amelia'].filter(o=>depByOwner[o].length).map(o=>{
     const sub = groupBy(depByOwner[o]);
     const secTotal = groupPlannedTotal(depByOwner[o]);
@@ -2451,7 +2453,7 @@ function renderBudget(){
         ${keys.map(g=>foldGroup(g, sub[g], secTotal, groupColor(g))).join('')}
       </div>`;
   }).join('') || `<div class="card">${emptyRow()}</div>`;
- 
+
   el.innerHTML = `
     <div class="topbar">
       <div class="eyebrow">Plan annuel</div>
@@ -2476,36 +2478,23 @@ function renderBudget(){
           <span><i style="background:${COL.amelia}"></i>Amélia ${fmt0(depPersoAmelia)}</span>
         </div>
       </div>
- 
+
       <div class="two-up">
         ${personCard(depScott)}
         ${personCard(depAmelia)}
       </div>
- 
-      <details class="fold plain" style="margin-bottom:14px;">
-        <summary>Répartition du commun : Scott ${splitScott}% · Amélia ${100-splitScott}%</summary>
-        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;margin-top:8px;">
-          <span>Part de Scott</span>
-          <input type="number" id="splitScott" min="0" max="100" step="1" value="${splitScott}" style="width:80px;">
-          <span>%</span>
-        </div>
-      </details>
- 
+
+      <div class="helper-note" style="margin-bottom:14px;">Répartition du commun au prorata des salaires : chacun fait le même effort (${effortPct}% de son salaire). Scott ${Math.round(splitScott)}% · Amélia ${100-Math.round(splitScott)}%.</div>
+
       <button class="btn btn-primary btn-block" id="addCatBtn" style="margin-bottom:16px;">+ Ajouter une catégorie</button>
- 
+
       <div class="sec-title"><span>Revenus</span><span>${fmt0(totalRev)}</span></div>
       ${revSections}
- 
+
       <div class="sec-title"><span>Dépenses</span><span>${fmt0(totalDep)}</span></div>
       ${depSections}
     </main>
   `;
-  document.getElementById('splitScott').onchange = async (e)=>{
-    const v = Math.max(0, Math.min(100, parseFloat(e.target.value)||0));
-    STATE.config.splitScott = v;
-    await saveConfig();
-    renderBudget();
-  };
   document.getElementById('addCatBtn').onclick = ()=> openCategoryModal();
   el.querySelectorAll('.cat-row').forEach(row=>{
     row.onclick = ()=>{
@@ -2526,6 +2515,86 @@ function catPlannedAmount(c, year){
   }
   return effectiveAnnual(c, y);
 }
+
+/* Part de Scott dans le commun = proportionnelle aux salaires (même % d'effort pour chacun) */
+function incomeSplitScott(year){
+  const rs = STATE.config.categories.filter(c=>c.type==='revenu' && ownerOf(c)==='moi').reduce((t,c)=>t+catPlannedAmount(c,year),0);
+  const ra = STATE.config.categories.filter(c=>c.type==='revenu' && ownerOf(c)==='amelia').reduce((t,c)=>t+catPlannedAmount(c,year),0);
+  if(rs+ra>0) return rs/(rs+ra)*100;
+  return (STATE.config.splitScott!=null ? Number(STATE.config.splitScott) : 50);
+}
+
+/* ===== Calendrier de choix de mois ===== */
+(function(){
+  const css = document.createElement('style');
+  css.textContent = `
+  input.mp{cursor:pointer;background-image:none}
+  .mp-pop{position:fixed;z-index:10000;background:var(--card,#fff);border:1px solid var(--line,#ddd);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:12px;width:268px}
+  .mp-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;font-weight:700}
+  .mp-head button{border:0;background:var(--bg,#f3f3f3);border-radius:8px;width:34px;height:34px;font-size:18px;cursor:pointer}
+  .mp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+  .mp-grid button{border:1px solid var(--line,#ddd);background:transparent;border-radius:10px;padding:10px 0;font-size:14px;cursor:pointer;color:inherit}
+  .mp-grid button.sel{background:var(--accent,#2f6f5e);color:#fff;border-color:transparent}
+  .mp-grid button:hover{background:var(--bg,#f3f3f3)}
+  .mp-grid button.sel:hover{background:var(--accent,#2f6f5e)}
+  .mp-foot{display:flex;justify-content:space-between;margin-top:8px}
+  .mp-foot button{border:0;background:transparent;color:var(--accent,#2f6f5e);font-weight:600;cursor:pointer;padding:6px}
+  `;
+  document.head.appendChild(css);
+  let pop=null;
+  function close(){ if(pop){pop.remove();pop=null;} }
+  function label(k){ return k ? formatMonthKey(k) : ''; }
+  function setKey(el,k){ el.dataset.key=k||''; el.value=''; el._set(k||''); }
+  window.initMonthPickers = function(root){
+    (root||document).querySelectorAll('input.mp').forEach(el=>{
+      if(el._mp) return; el._mp=true;
+      const initial = el.getAttribute('value')||'';
+      let key = initial;
+      el.readOnly = true;
+      el.placeholder = 'Choisir un mois 📅';
+      const proto = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value');
+      el._set = k=>{ key=k; proto.set.call(el, k?label(k):''); };
+      Object.defineProperty(el,'value',{get(){return key;},set(v){ el._set(v||''); }});
+      el._set(initial);
+      el.addEventListener('click', e=>{ e.stopPropagation(); open(el); });
+      el.addEventListener('focus', ()=>open(el));
+    });
+  };
+  function open(el){
+    close();
+    let year = el.value ? Number(el.value.split('-')[0]) : (STATE.currentYear||new Date().getFullYear());
+    pop = document.createElement('div'); pop.className='mp-pop';
+    const draw = ()=>{
+      const cur = el.value;
+      pop.innerHTML = `<div class="mp-head"><button type="button" data-a="prev">‹</button><span>${year}</span><button type="button" data-a="next">›</button></div>
+      <div class="mp-grid">${MONTHS.map((m,i)=>{const k=year+'-'+String(i+1).padStart(2,'0');return `<button type="button" data-k="${k}" class="${k===cur?'sel':''}">${m.slice(0,4)}${m.length>4?'.':''}</button>`;}).join('')}</div>
+      <div class="mp-foot"><button type="button" data-a="clear">Effacer</button><button type="button" data-a="today">Ce mois-ci</button></div>`;
+    };
+    draw();
+    pop.addEventListener('click', e=>{
+      e.stopPropagation();
+      const b=e.target.closest('button'); if(!b) return;
+      if(b.dataset.a==='prev'){year--;draw();return;}
+      if(b.dataset.a==='next'){year++;draw();return;}
+      let k=null;
+      if(b.dataset.k) k=b.dataset.k;
+      else if(b.dataset.a==='today'){const d=new Date();k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');}
+      else if(b.dataset.a==='clear') k='';
+      else return;
+      el._set(k); close();
+      el.dispatchEvent(new Event('input',{bubbles:true}));
+      el.dispatchEvent(new Event('change',{bubbles:true}));
+    });
+    document.body.appendChild(pop);
+    const r=el.getBoundingClientRect();
+    const w=268, h=pop.offsetHeight;
+    let left=Math.min(Math.max(8,r.left), window.innerWidth-w-8);
+    let top=r.bottom+6; if(top+h>window.innerHeight-8) top=Math.max(8,r.top-h-6);
+    pop.style.left=left+'px'; pop.style.top=top+'px';
+  }
+  document.addEventListener('click', e=>{ if(pop && !pop.contains(e.target)) close(); });
+})();
+
 function groupPlannedTotal(list, year){ return list.reduce((s,c)=>s+catPlannedAmount(c, year),0); }
 function budgetRow(c){
   const owner = ownerOf(c);
@@ -2581,14 +2650,14 @@ function openCategoryModal(c=null){
       ${STATE.config.accounts.map(a=>`<option value="${a.id}" ${c&&c.accountId===a.id?'selected':''}>${a.name}</option>`).join('')}
     </select>
     <div class="helper-note">Utile pour savoir combien un compte précis doit contenir (ex : Voyage → Compte commun épargne).</div>
- 
+
     <label>Durée</label>
     <div class="seg" id="catDurationSeg">
       <button type="button" data-duration="permanent" class="active">Permanent</button>
       <button type="button" data-duration="ponctuel">Ponctuel (nouveau)</button>
     </div>
     <div class="helper-note" id="durationHelp" style="margin-top:6px;"></div>
- 
+
     <div id="permanentWrap">
       <div class="field-row">
         <div>
@@ -2618,7 +2687,7 @@ function openCategoryModal(c=null){
       <div id="catStartWrap" style="${c&&c.mode==='echeance'?'display:none;':''}border-top:1px solid var(--line);margin-top:14px;padding-top:12px;">
         <label style="margin-top:0;">Ce poste démarre à partir d'un mois précis (optionnel)</label>
         <div class="helper-note" style="margin-top:0;">Laissez vide si ça existe depuis toujours. Sinon, rien ne sera compté avant ce mois — et le montant ci-dessus s'appliquera ensuite pour toujours, sans date de fin (ex : nouvel abonnement souscrit en octobre).</div>
-        <input type="month" id="catStartFrom" value="${c&&c.startKey?c.startKey:''}" style="margin-top:8px;">
+        <input type="text" class="mp" id="catStartFrom" value="${c&&c.startKey?c.startKey:''}" style="margin-top:8px;">
       </div>
       <div id="permChangeWrap" style="${c&&c.mode==='echeance'?'display:none;':''}border-top:1px solid var(--line);margin-top:14px;padding-top:12px;">
         <label style="margin-top:0;">Changement de montant programmé (optionnel)</label>
@@ -2626,7 +2695,7 @@ function openCategoryModal(c=null){
         <div class="field-row" style="margin-top:8px;">
           <div>
             <label>À partir de</label>
-            <input type="month" id="catSchedFrom" value="${c&&c.scheduledChange?c.scheduledChange.fromKey:''}">
+            <input type="text" class="mp" id="catSchedFrom" value="${c&&c.scheduledChange?c.scheduledChange.fromKey:''}">
           </div>
           <div>
             <label>Nouveau montant/mois (€)</label>
@@ -2636,17 +2705,17 @@ function openCategoryModal(c=null){
         <span class="link" id="catSchedClear" style="font-size:12px;">Effacer le changement programmé</span>
       </div>
     </div>
- 
+
     <div id="ponctuelWrap" style="display:none;border-top:1px solid var(--line);margin-top:14px;padding-top:12px;">
       <div class="helper-note" style="margin-top:0;">Une dépense qui vient de vous tomber dessus et qui ne durera qu'un temps (ex : assurance exceptionnelle de septembre à décembre, taxe imprévue). Elle sera répartie sur les mois choisis, puis disparaîtra du budget ensuite.</div>
       <div class="field-row" style="margin-top:8px;">
         <div>
           <label>À partir de</label>
-          <input type="month" id="ponctFrom" value="${c&&c.scheduledChange&&c.scheduledChange.toKey?c.scheduledChange.fromKey:''}">
+          <input type="text" class="mp" id="ponctFrom" value="${c&&c.scheduledChange&&c.scheduledChange.toKey?c.scheduledChange.fromKey:''}">
         </div>
         <div>
           <label>Jusqu'à</label>
-          <input type="month" id="ponctTo" value="${c&&c.scheduledChange&&c.scheduledChange.toKey?c.scheduledChange.toKey:''}">
+          <input type="text" class="mp" id="ponctTo" value="${c&&c.scheduledChange&&c.scheduledChange.toKey?c.scheduledChange.toKey:''}">
         </div>
       </div>
       <div class="seg" id="ponctAmountModeSeg" style="margin-top:10px;">
@@ -2665,7 +2734,8 @@ function openCategoryModal(c=null){
     ${isEdit?'<button class="btn btn-danger" id="catDeleteBtn">Supprimer</button>':''}
     <button class="btn btn-primary" id="catSaveBtn">Enregistrer</button>
   `);
- 
+
+  initMonthPickers(document);
   let type = c ? c.type : 'depense';
   document.querySelectorAll('#catTypeSeg button').forEach(b=>{
     b.onclick=()=>{ type=b.dataset.type; document.querySelectorAll('#catTypeSeg button').forEach(x=>x.classList.toggle('active',x===b)); };
@@ -2716,7 +2786,7 @@ function openCategoryModal(c=null){
     document.getElementById('catSchedFrom').value = '';
     document.getElementById('catSchedAmount').value = '';
   };
- 
+
   // ---- Durée : Permanent vs Ponctuel (nouveau) ----
   const isPonctuel = !!(c && c.mode==='mensuel' && Number(c.annual||0)===0 && c.scheduledChange && c.scheduledChange.toKey);
   let duration = isPonctuel ? 'ponctuel' : 'permanent';
@@ -2735,7 +2805,7 @@ function openCategoryModal(c=null){
     b.onclick = ()=>{ duration = b.dataset.duration; setDurationUI(); };
   });
   setDurationUI();
- 
+
   let ponctAmountMode = 'monthly';
   const ponctFromEl = document.getElementById('ponctFrom');
   const ponctToEl = document.getElementById('ponctTo');
@@ -2764,7 +2834,7 @@ function openCategoryModal(c=null){
   ponctAmountEl.addEventListener('input', updatePonctHelp);
   updatePonctHelp();
   updateHelp();
- 
+
   document.getElementById('catSaveBtn').onclick = async ()=>{
     const name = document.getElementById('catName').value.trim();
     const groupSelVal = document.getElementById('catGroupSelect').value;
@@ -2773,7 +2843,7 @@ function openCategoryModal(c=null){
     const accountId = document.getElementById('catAccount').value || null;
     const icon = document.getElementById('catIcon').value.trim() || null;
     if(!name){ toast('Le nom est requis'); return; }
- 
+
     let annual, mode, dueMonth, scheduledChange, startKey;
     if(duration==='ponctuel'){
       const from = ponctFromEl.value, to = ponctToEl.value;
@@ -2797,7 +2867,7 @@ function openCategoryModal(c=null){
       const startFrom = document.getElementById('catStartFrom').value;
       startKey = (mode==='mensuel' && startFrom) ? startFrom : null;
     }
- 
+
     if(isEdit){
       Object.assign(c, {name, group, annual, mode, dueMonth, type, owner, accountId, icon, scheduledChange, startKey});
     } else {
@@ -2818,7 +2888,7 @@ function openCategoryModal(c=null){
     };
   }
 }
- 
+
 /* ============================= COMPTES ============================= */
 function renderAccounts(){
   const el = document.getElementById('screen-accounts');
@@ -2827,7 +2897,7 @@ function renderAccounts(){
   const groups = {commun:[], moi:[], amelia:[]};
   accounts.forEach(a=>{ (groups[ownerOf(a)] = groups[ownerOf(a)]||[]).push(a); });
   const groupLabel = {commun:'Comptes communs', moi:'Comptes Scott', amelia:'Comptes d’Amélia'};
- 
+
   el.innerHTML = `
     <div class="topbar">
       <div class="eyebrow">Patrimoine</div>
@@ -2843,7 +2913,7 @@ function renderAccounts(){
         <button class="btn btn-primary" style="flex:1" id="addAccBtn">+ Compte</button>
         <button class="btn btn-ghost" style="flex:1" id="virementBtnAcc">↔ Virement</button>
       </div>
- 
+
       ${['commun','moi','amelia'].filter(o=>groups[o].length).map(o=>`
         <div class="group-header">${groupLabel[o]} · ${fmt(groups[o].reduce((s,a)=>s+soldeTheorique(a),0))}</div>
         <div class="card">
@@ -2865,7 +2935,7 @@ function renderAccounts(){
         </div>
       `).join('') || emptyRow()}
       <div class="helper-note">Astuce : quand vous consultez le vrai solde d'un compte en banque, ouvrez-le ici et « pointez » la nouvelle valeur — l'appli recalculera le théorique automatiquement ensuite à partir des mouvements que vous ajoutez. Un compte peut afficher un budget mensuel ou une réserve pour échéances si des catégories lui sont associées dans Budgets.</div>
- 
+
       <div class="card" style="margin-top:6px;">
         <div class="card-title">Sauvegarde &amp; synchronisation</div>
         <p class="helper-note" style="margin-top:0;">Vos données sont synchronisées en temps réel entre vous deux, en dehors de Claude. Ce bouton te permet en plus de garder une copie de secours à tout moment.</p>
@@ -2886,7 +2956,7 @@ function renderAccounts(){
   document.getElementById('importDataBtn').onclick = ()=> document.getElementById('importDataFile').click();
   document.getElementById('importDataFile').onchange = (e)=> { if(e.target.files[0]) importAllData(e.target.files[0]); };
   document.getElementById('logoutLink').onclick = ()=> auth.signOut();
- 
+
   el.querySelectorAll('.acc-row').forEach(row=>{
     row.onclick = ()=>{
       const a = STATE.config.accounts.find(x=>x.id===row.dataset.id);
@@ -2937,7 +3007,7 @@ function openAccountModal(a=null){
     };
   }
 }
- 
+
 /* ============================= INIT ============================= */
 async function init(){
   await loadConfig();
@@ -2947,4 +3017,3 @@ async function init(){
 </script>
 </body>
 </html>
- 
