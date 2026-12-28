@@ -2262,6 +2262,19 @@ function renderRecap(){
         <div class="legend"><span><i style="background:var(--good)"></i>Reçu</span><span><i style="background:var(--gold)"></i>Dépensé</span></div>
       </div>
 
+      ${(()=>{
+        const salPrev = personRecap.reduce((t,p)=>t+groupPlannedTotal(catsOf('revenu',p.o),year),0);
+        const salReal = personRecap.reduce((t,p)=>t+sumReal(catsOf('revenu',p.o),'revenu'),0);
+        const nPrev = comDepPrev-comRevPrev, nReal = comDepReal-comRevReal;
+        const ePrev = salPrev>0 ? nPrev/salPrev*100 : 0, eReal = salReal>0 ? nReal/salReal*100 : 0;
+        const f1 = v=>String(Math.round(v*10)/10).replace('.',',');
+        return `<div class="card" style="margin-bottom:14px;">
+          <div class="card-head"><div class="card-title">Effort pour le compte commun · ${year}</div></div>
+          <div class="big-num">${f1(eReal)} %</div>
+          <div class="sub-note">réel à ce jour (${fmt0(nReal)} de charges communes ÷ ${fmt0(salReal)} de salaires reçus) · prévu sur l'année : ${f1(ePrev)} %</div>
+        </div>`;
+      })()}
+
       <div class="two-up">
         ${personRecap.map(p=>{
           const mx = Math.max(p.revReal, p.depReal, 1);
@@ -2377,18 +2390,25 @@ function renderBudget(){
   const splitShare = {moi: splitScott/100, amelia: 1 - splitScott/100};
   const depCommun = groupPlannedTotal(depByOwner.commun||[]);
   const revCommun = groupPlannedTotal(revGroups.commun||[]);
+  const salScott = groupPlannedTotal(revGroups.moi||[]), salAmelia = groupPlannedTotal(revGroups.amelia||[]);
+  const communNet = depCommun - revCommun;
+  const effortRaw = (salScott+salAmelia)>0 ? communNet/(salScott+salAmelia)*100 : 0;   // effort nécessaire
+  const effortNeeded = Math.round(effortRaw*10)/10;
+  const chosen = STATE.config.effortChosen;
+  const effortUsed = (chosen!=null && chosen!=='' && !isNaN(Number(chosen))) ? Number(chosen) : effortRaw;
+  const isCustom = effortUsed!==effortRaw && chosen!=null && chosen!=='';
+  const fp = v=>String(Math.round(v*10)/10).replace('.',',');
+  const effortFmt = fp(effortUsed);
+  const totalVerse = (salScott+salAmelia)*effortUsed/100;
+  const marge = totalVerse - communNet;
   const personSummary = ['moi','amelia'].map(o=>{
     const perso = groupPlannedTotal(depByOwner[o]||[]);
-    const partCommun = depCommun*splitShare[o];
-    const revPerso = groupPlannedTotal(revGroups[o]||[]);
-    const revPart = revCommun*splitShare[o];
-    const revenus = revPerso + revPart;
+    const revenus = groupPlannedTotal(revGroups[o]||[]);
+    const partCommun = revenus*effortUsed/100;
     const depTotal = perso + partCommun;
-    return {o, perso, partCommun, revenus, depTotal, eco: revenus-depTotal, pct: Math.round(splitShare[o]*100)};
+    return {o, perso, partCommun, revenus, depTotal, eco: revenus-depTotal};
   });
 
-  const effortBase = personSummary[0].revenus + personSummary[1].revenus;
-  const effortPct = effortBase>0 ? Math.round(depCommun/effortBase*100) : 0;
   const year = new Date().getFullYear();
   const depScott = personSummary[0], depAmelia = personSummary[1];
   const depPersoScott = depScott.perso, depPersoAmelia = depAmelia.perso;
@@ -2400,7 +2420,7 @@ function renderBudget(){
     return `
       <div class="card">
         <div class="card-head">
-          <div class="card-title">${p.o==='moi'?'Scott':'Amélia'} · ${p.pct}% du commun · effort ${p.revenus>0?Math.round(p.partCommun/p.revenus*100):0}%</div>
+          <div class="card-title">${p.o==='moi'?'Scott':'Amélia'} · ${effortFmt} % de son salaire au commun</div>
         </div>
         <div class="big-num ${p.eco>=0?'good':'bad'}">${fmtSigned0(p.eco)}</div>
         <div class="sub-note">d'économies visées sur ${fmt0(p.revenus)} de revenus</div>
@@ -2479,12 +2499,31 @@ function renderBudget(){
         </div>
       </div>
 
+      <div class="card" style="margin-bottom:14px;">
+        <div class="card-head"><div class="card-title">Effort pour le compte commun</div></div>
+        <div class="big-num ${effortRaw>100?'bad':''}">${fp(effortNeeded)} %</div>
+        <div class="sub-note">effort nécessaire pour couvrir ${fmt0(communNet)} de charges communes avec ${fmt0(salScott+salAmelia)} de salaires cumulés</div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0 4px;font-size:14px;">
+          <b>Effort choisi</b>
+          <input type="number" id="effortChosen" min="0" max="100" step="0.1" value="${isCustom?effortUsed:''}" placeholder="${fp(effortNeeded)}" style="width:90px;">
+          <span>% de chaque salaire</span>
+          ${isCustom?'<button type="button" class="btn" id="effortReset" style="padding:6px 10px;">Revenir à '+fp(effortNeeded)+' %</button>':''}
+        </div>
+        <div class="sub-note" style="margin-bottom:12px;">Laisse vide pour utiliser l'effort nécessaire.</div>
+        ${[['Scott',salScott,'#3E5C76'],['Amélia',salAmelia,'var(--gold)']].map(([n,sal,col])=>`
+          <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;"><span>${n} · ${fmt0(sal)} de salaire</span><b>${fmt0(sal*effortUsed/100)} / an · ${fmt0(sal*effortUsed/100/12)} / mois</b></div>
+          ${miniBar(Math.min(effortUsed,100),null,col)}`).join('<div style="height:8px"></div>')}
+        <div style="margin-top:12px;font-size:13px;display:flex;justify-content:space-between;">
+          <span>Total à verser sur le commun</span><b>${fmt0(totalVerse)} / an · ${fmt0(totalVerse/12)} / mois</b>
+        </div>
+        <div class="sub-note" style="margin-top:4px;color:${marge>=-0.5?'var(--good)':'var(--bad,#b4442c)'};">${Math.abs(marge)<0.5 ? 'Pile ce qu\'il faut pour les charges communes.' : (marge>0 ? '+'+fmt0(marge)+' de marge au-dessus des charges communes (épargne du compte commun).' : fmt0(-marge)+' manquants par rapport aux charges communes.')}</div>
+      </div>
+
       <div class="two-up">
         ${personCard(depScott)}
         ${personCard(depAmelia)}
       </div>
 
-      <div class="helper-note" style="margin-bottom:14px;">Répartition du commun au prorata des salaires : chacun fait le même effort (${effortPct}% de son salaire). Scott ${Math.round(splitScott)}% · Amélia ${100-Math.round(splitScott)}%.</div>
 
       <button class="btn btn-primary btn-block" id="addCatBtn" style="margin-bottom:16px;">+ Ajouter une catégorie</button>
 
@@ -2495,6 +2534,13 @@ function renderBudget(){
       ${depSections}
     </main>
   `;
+  document.getElementById('effortChosen').onchange = async (e)=>{
+    const v = e.target.value.trim();
+    STATE.config.effortChosen = v==='' ? null : Math.max(0, Math.min(100, parseFloat(v)||0));
+    await saveConfig(); renderBudget();
+  };
+  const effReset = document.getElementById('effortReset');
+  if(effReset) effReset.onclick = async ()=>{ STATE.config.effortChosen = null; await saveConfig(); renderBudget(); };
   document.getElementById('addCatBtn').onclick = ()=> openCategoryModal();
   el.querySelectorAll('.cat-row').forEach(row=>{
     row.onclick = ()=>{
